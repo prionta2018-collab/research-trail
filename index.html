@@ -157,11 +157,11 @@ main{min-width:0;padding-block:48px 40px;padding-left:max(16px,env(safe-area-ins
 .parthead{margin-bottom:28px}
 .parthead .eyebrow{display:block;margin-bottom:6px}
 
-.inshort{border-radius:var(--radius);background:var(--hero-bg);border:1px solid var(--line);padding:22px 24px;margin-bottom:44px}
-.inshort h2{font-family:var(--f-body);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.inshort{border-radius:var(--radius);background:color-mix(in srgb,var(--ok) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--ok) 26%,var(--line));padding:22px 24px;margin-bottom:44px}
+.inshort h2{font-family:var(--f-body);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);margin-bottom:12px}
 .inshort ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px}
 .inshort li{display:flex;gap:12px;align-items:flex-start;line-height:1.5}
-.inshort li .ico{width:20px;height:20px;color:var(--accent);margin-top:2px}
+.inshort li .ico{width:20px;height:20px;color:var(--ok);margin-top:2px}
 
 section.block{margin-bottom:64px;scroll-margin-top:110px}
 .bhead{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
@@ -236,15 +236,15 @@ section.block{margin-bottom:64px;scroll-margin-top:110px}
 /* steps */
 .steps{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:s;max-width:760px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:16px;padding:18px 20px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:color-mix(in srgb,var(--c,var(--accent)) 15%,var(--surface));color:var(--c,var(--accent));font-weight:700}
 .steps b{display:block;font-size:1.04rem;margin-bottom:4px;line-height:1.35}
 .steps span{color:var(--muted);line-height:1.6}
 
 .notes{padding-left:1.15rem;display:flex;flex-direction:column;gap:10px}
-.notes li::marker{color:var(--accent)}
+.notes li::marker{color:var(--c,var(--accent))}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
-.panel{border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;background:var(--surface);min-width:0}
-.panel h3{margin-bottom:12px;display:flex;gap:8px;align-items:center}
+.panel{border:1px solid color-mix(in srgb,var(--c,var(--accent)) 20%,var(--line));border-radius:var(--radius);padding:22px 24px;background:color-mix(in srgb,var(--c,var(--accent)) 5%,var(--surface));min-width:0}
+.panel h3{margin-bottom:12px;display:flex;gap:8px;align-items:center;color:var(--c,var(--ink))}
 .panel p{color:var(--muted)}
 .panel.warn{background:var(--warn-soft);border-color:color-mix(in srgb,var(--warn) 35%,var(--line))}
 .panel.warn h3{color:var(--warn)}
@@ -294,21 +294,23 @@ td:first-child{font-weight:700;white-space:nowrap}
 @media (hover:none){.hint{display:none}}
 .intro3{display:grid;grid-template-columns:1fr;gap:22px}
 @container (min-width:720px){.intro3{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
-.intro3>div{padding-top:16px;border-top:1px solid var(--line-strong)}
-.intro3 h3{font-family:var(--f-body);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;font-weight:700}
+.intro3>div{--k:var(--accent);padding:20px 22px;border-radius:14px;background:color-mix(in srgb,var(--k) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--k) 24%,var(--line))}
+.intro3>div:nth-child(2){--k:var(--c-start)}
+.intro3>div:nth-child(3){--k:var(--c-writing)}
+.intro3 h3{font-family:var(--f-body);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--k);margin-bottom:8px;font-weight:700}
 .intro3 p{color:var(--muted);line-height:1.65}
 .where{display:grid;grid-template-columns:1fr;gap:12px}
 @container (min-width:480px){.where{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @container (min-width:820px){.where{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.where a{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);text-decoration:none;color:var(--ink);font-weight:700;line-height:1.3;transition:border-color .15s,box-shadow .15s}
+.where a{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--c) 22%,var(--line));background:color-mix(in srgb,var(--c) 6%,var(--surface));text-decoration:none;color:var(--ink);font-weight:700;line-height:1.3;transition:border-color .15s,box-shadow .15s}
 @container (min-width:820px){.where a{flex-direction:column;align-items:flex-start;padding:18px}}
-.where a:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.where a:hover{border-color:var(--c);box-shadow:var(--shadow)}
 .where small{display:block;font-weight:400;color:var(--faint);font-size:.84rem;margin-top:3px}
 .path{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;position:relative}
 .path::before{content:"";position:absolute;left:40px;top:30px;bottom:30px;width:2px;background:var(--line-strong)}
 .path a{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
 .path a:hover{border-color:var(--accent);box-shadow:var(--shadow)}
-.path .pnum{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+.path .pnum{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--surface);border:2px solid var(--c,var(--accent));color:var(--c,var(--accent));font-weight:700;font-variant-numeric:tabular-nums}
 .path a.done .pnum{background:var(--ok);border-color:var(--ok);color:var(--surface)}
 .path .pt b{display:block;font-family:var(--f-display);font-size:1.15rem;font-weight:600;line-height:1.3}
 .path .pt span{display:block;color:var(--muted);font-size:.95rem;line-height:1.5;margin-top:2px}
@@ -398,6 +400,25 @@ dl.gloss dd{margin:0;color:var(--muted);line-height:1.55}
 .pager small{font-family:var(--f-mono);font-size:.74rem;color:var(--faint);font-weight:400}
 @media (max-width:560px){.pager{grid-template-columns:1fr}.pager a.next{grid-column:1}}
 .note{font-size:.9rem;color:var(--faint)}
+.pagehero{padding:30px 32px;border-radius:20px;background:color-mix(in srgb,var(--c) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--c) 22%,var(--line));margin-bottom:28px}
+.pagehero .phead{margin:0}
+.pagehero .lede{margin:16px 0 0}
+.pagehero .tile{background:color-mix(in srgb,var(--c) 16%,var(--surface))}
+@media (max-width:600px){.pagehero{padding:22px 20px}}
+.calls{display:grid;grid-template-columns:1fr;gap:14px;margin:-20px 0 56px}
+@container (min-width:700px){.calls.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.call{--k:var(--accent);display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:14px;background:color-mix(in srgb,var(--k) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--k) 28%,var(--line))}
+.call-eee{--k:var(--c-start)} .call-warn{--k:var(--warn)} .call-key{--k:var(--ok)}
+.call .cico{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;flex:none;background:color-mix(in srgb,var(--k) 18%,var(--surface));color:var(--k)}
+.call .cico .ico{width:20px;height:20px}
+.call b{display:block;color:var(--k);margin-bottom:4px;line-height:1.35}
+.call p{line-height:1.6}
+.resume{display:flex;align-items:center;gap:16px;padding:18px 22px;margin:-28px 0 48px;border-radius:16px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--accent) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line))}
+.resume:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.resume small{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.resume b{font-family:var(--f-display);font-size:1.12rem;font-weight:600}
+.resume .cico{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;flex:none;background:var(--accent);color:var(--accent-ink)}
+.resume .arrow{margin-left:auto;font-size:1.4rem;color:var(--accent)}
 .sitefoot{margin-top:80px;padding-top:28px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:24px;font-size:.9rem;color:var(--muted)}
 .sitefoot b{display:block;font-family:var(--f-display);font-size:1.12rem;color:var(--ink);margin-bottom:4px}
 .sitefoot p{line-height:1.6}
@@ -475,6 +496,9 @@ const ICON={
   toolkit:"M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
   glossary:"M3 19l5-14 5 14M5 14h6M15 9h6M15 13h6M15 17h6",
   papers:"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6M14 3l5 5v2M14 3v5h5M8 9h3M8 13h4M16.5 13a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7zM21 21.5l-2-2",
+  bulb:"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z",
+  bolt:"M13 2L4 14h7l-1 8 9-12h-7z",
+  play:"M8 5l11 7-11 7z",
   check:"M5 12l4.5 4.5L19 7",
   search:"M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4-4",
   alert:"M12 3l10 18H2zM12 10v4M12 17.5v.5",
@@ -670,6 +694,42 @@ gantt:()=>FIG("A typical one-year project plan",SV(680,340,560,"Gantt chart of a
   T(145,42,[["message","tm"]])+T(285,42,[["signal","tm"]])+T(395,42,[["received signal","tm"]])+T(535,42,[["message","tm"]])),
   "Simplified redrawing of Fig. 1 in Shannon’s paper. Every later equation refers to one of these blocks. Define your own system model the same way before any maths.")
 };
+
+/* Coloured tip boxes shown at the end of a part: tip, eee, warn, key */
+const CALLOUTS={
+  "start:first":[["eee","From area to question","“Renewable energy” → “solar converters” → “MPPT under partial shading” → “Can a new MPPT method track the true maximum in under 50 ms on a low-cost MCU?”"],["tip","Keep a research diary","Write down every idea, paper and result with a date. It saves you weeks when you write your thesis."]],
+  "start:plan":[["warn","Order parts early","Components for a prototype can take weeks to arrive, and PCBs need time to be made. Order as soon as your design is fixed."],["key","Buffer time is not wasted time","Simulations fail, boards need a second version and supervisors travel. Plan for it."]],
+  "start:search":[["tip","Search like an expert","Use quotes for exact phrases, OR for synonyms and AND to combine ideas: (\"boost converter\" OR \"step-up converter\") AND efficiency."],["eee","Start with IEEE Xplore","For EEE topics, search IEEE Xplore first, filter to the last five years, and sort by citations to find the key papers."]],
+  "start:question":[["key","Answerable with what you have","A good question can be answered with your time, equipment, data and skills. If not, narrow it."]],
+  "start:funding":[["tip","Ask close to home first","Many universities, departments and IEEE student branches offer small grants for student projects and conference travel."]],
+  "essentials:types":[["eee","Typical EEE research","Most EEE projects are quantitative and experimental: model it, simulate it, build it, measure it, and compare."]],
+  "essentials:design":[["warn","Measure more than once","Repeat measurements and report the mean and spread, plus the accuracy of your instruments (for example ±1% for a current probe)."]],
+  "essentials:stats":[["tip","Keep your analysis as a script","Do analysis in MATLAB or Python rather than by hand. Anyone, including you in six months, can re-run it and get the same numbers."]],
+  "essentials:data":[["key","The 3-2-1 backup rule","Keep 3 copies of your data, on 2 different types of storage, with 1 copy off-site or in the cloud."]],
+  "rules:ethics":[["eee","Do EEE projects need ethics approval?","Pure circuit, simulation or hardware work usually does not. You need approval if you survey or interview people, test devices on people, or use personal data such as household smart-meter readings."]],
+  "rules:integrity":[["warn","Agree authorship early","Decide who is an author, and in what order, before you start writing. Changing it at the end causes most authorship disputes."]],
+  "rules:plagiarism":[["warn","Figures count too","Copying a figure from a datasheet or paper without credit is plagiarism. Redraw it and cite the source, or get permission to reuse it."]],
+  "rules:predatory":[["key","If a journal emails you first, be careful","Reputable journals rarely invite unknown students to submit. Check the journal on DOAJ or Scimago before replying."]],
+  "writing:structure":[["tip","One-sentence test","Write your main finding in one sentence. Every section of the paper should support that sentence."]],
+  "writing:drafting":[["eee","Figures carry EEE papers","Waveforms, efficiency curves and Bode plots are your evidence. Make them first, then write the text around them."]],
+  "writing:style":[["tip","IEEE reference style in one line","Number references in square brackets, like [1], in the order you first cite them. Your reference manager can do this automatically."]],
+  "writing:tools":[["tip","Keep plots sharp","Export plots as vector files (PDF, SVG or EPS) so lines and text stay crisp when zoomed or printed."]],
+  "writing:rejection":[["key","Read the journal before you write for it","Skim the last few issues. If your paper does not look like theirs, it probably belongs in a different journal."]],
+  "papers:read":[["tip","Skim first","Never read a paper start to finish on the first pass. Ten minutes on the highlighted parts tells you whether it is worth an hour."]],
+  "papers:six":[["key","What to copy","Copy the structure, figures and reasoning of good papers. Never copy their sentences."]],
+  "papers:eee":[["warn","State your test conditions","Always give input voltage, load, switching frequency, temperature and instruments, so others can compare and repeat your results."]],
+  "papers:template":[["tip","Write inside the template","Download the official IEEE template before you start and write in it from day one. Reformatting at the end takes days."]],
+  "journals:fields":[["eee","Look at the specialist IEEE journals","Besides famous general journals, check the IEEE Transactions and Letters in your exact area, such as power electronics, smart grid or signal processing."]],
+  "journals:compare":[["warn","Compare within one field only","Impact factors differ hugely between fields. A strong engineering journal may have a lower number than an average medical journal."]],
+  "publishing:process":[["key","Rejection is normal","Most papers are rejected at least once. Use the reviews to improve the paper, then submit to a better-matched journal."]],
+  "publishing:choose":[["tip","Check fees and timing","Before you submit, look up the article fee (if any), the average time to first decision, and whether the journal accepts preprints."]],
+  "publishing:review":[["tip","Make the reviewer’s job easy","Answer every comment, quote the change you made, and give the page and line number."]],
+  "publishing:open":[["eee","Sharing an IEEE paper","Check IEEE’s author posting policy before sharing your accepted manuscript on your website, a repository or arXiv."]],
+  "publishing:after":[["tip","Update your profiles","Within a week of publication, add the paper to ORCID and Google Scholar and share the DOI link."]],
+  "toolkit:reading":[["tip","Let papers come to you","Set two or three Google Scholar alerts for your topic and key authors. Ten minutes a week keeps you up to date."]]
+};
+const CALLLABEL={tip:["Tip","bulb"],eee:["EEE example","bolt"],warn:["Watch out","alert"],key:["Key point","good"]};
+const callout=([t,h,x])=>`<div class="call call-${t}" role="note"><span class="cico">${icon(CALLLABEL[t][1])}</span><div><b>${CALLLABEL[t][0]}: ${h}</b><p>${x}</p></div></div>`;
 
 /* Which blocks and figures appear in each part of each page */
 const PARTS={
@@ -1569,11 +1629,12 @@ function renderPage(p,partId){
   const content=items.map(it=>it.startsWith("fig:")?(FIGS[it.slice(4)]?FIGS[it.slice(4)]():""):renderBlock(p,p.blocks.find(b=>b.id===it))).join("");
   const prev=pi>0?`<a href="${href(pi-1)}"><small>← Previous part</small>${parts[pi-1][1]}</a>`:prevPage?`<a href="#${prevPage.id}"><small>← Previous page</small>${prevPage.title}</a>`:"<span></span>";
   const next=pi<parts.length-1?`<a class="next" href="${href(pi+1)}"><small>Next part ${pi+2} of ${parts.length} →</small>${parts[pi+1][1]}</a>`:nextPage?`<a class="next" href="#${nextPage.id}"><small>Next page →</small>${nextPage.title}</a>`:"";
-  return `<header class="phead"><span class="tile lg" style="${cvar(p.id)}">${icon(p.id)}</span><span class="eyebrow">${p.kicker}</span><h1 tabindex="-1">${p.title}</h1></header>
-  ${pi===0?`<p class="lede">${p.lede}</p>`:`<div style="height:20px"></div>`}
+  return `<div class="pagehero"><header class="phead"><span class="tile lg" style="${cvar(p.id)}">${icon(p.id)}</span><span class="eyebrow">${p.kicker}</span><h1 tabindex="-1">${p.title}</h1></header>
+  ${pi===0?`<p class="lede">${p.lede}</p>`:""}</div>
   ${parts.length>1?`<nav class="parts" aria-label="Parts of this page">${parts.map((x,k)=>`<a href="${href(k)}" ${k===pi?'aria-current="step"':""}><span class="pn">${k+1}</span>${x[1]}</a>`).join("")}</nav>`:""}
   ${pi===0&&keys.length?`<div class="inshort"><h2>In short</h2><ul>${keys.map(k=>`<li>${icon("check")}<span>${k}</span></li>`).join("")}</ul></div>`:""}
   ${content}
+  ${(()=>{const c=CALLOUTS[p.id+":"+parts[pi][0]]||[];return c.length?`<div class="calls${c.length>1?" two":""}">${c.map(callout).join("")}</div>`:""})()}
   <nav class="pager">${prev}${next}</nav>`;
 }
 
@@ -1587,6 +1648,8 @@ function allLinks(){
 const LINKS=allLinks();
 function countLinks(p){return (p.id==="journals"?JOURNALS.reduce((a,g)=>a+g.items.length,0):0)+(p.id==="papers"?PAPERS.length:0)+p.blocks.reduce((a,b)=>a+(b.links?b.links.length:0),0)}
 
+function resumeBox(){const l=store.get("rc-last");if(!l||!l.h||!routeIds.has(String(l.h).split("-")[0]))return "";
+  return `<a class="resume" href="#${esc(l.h)}"><span class="cico">${icon("play")}</span><span><small>Continue where you left off</small><b>${esc(l.t)}${l.s?" · "+esc(l.s):""}</b></span><span class="arrow">→</span></a>`}
 function renderHome(){
   const total=new Set(LINKS.map(l=>l.u)).size, nfig=Object.keys(FIGS).length, stages=PAGES.filter(p=>!p.ref);
   const eee=["https://ieeexplore.ieee.org","https://arxiv.org/archive/eess","https://ieeeaccess.ieee.org","https://template-selector.ieee.org","https://www.overleaf.com","https://www.zotero.org"].map(u=>LINKS.find(l=>l.u===u)).filter(Boolean);
@@ -1599,7 +1662,7 @@ function renderHome(){
     <div class="search">${icon("search")}<input id="q" type="search" aria-label="Search all resources" placeholder="Search: IEEE, ethics, LaTeX, Lancet…" autocomplete="off"></div>
     <span class="hint">Tip: press <kbd>/</kbd> to search from any page</span>
   </div></section>
-  <section class="block" id="results-wrap" hidden><div class="bhead"><h2 id="rcount">Results</h2></div><div class="links" id="results"></div></section>
+  ${resumeBox()}<section class="block" id="results-wrap" hidden><div class="bhead"><h2 id="rcount">Results</h2></div><div class="links" id="results"></div></section>
   <div id="home-main">
     <section class="block"><div class="intro3">
       <div><h3>Who it’s for</h3><p>Undergraduates working on a thesis or final-year project, new graduate students, and anyone writing a first paper.</p></div>
@@ -1609,7 +1672,7 @@ function renderHome(){
     <section class="block"><div class="bhead"><h2>Where are you right now?</h2><p>Jump straight to the help you need.</p></div>
       <div class="where">${WHERE.map(([id,t,s])=>`<a href="#${id}" style="${cvar(id)}"><span class="tile">${icon(id)}</span><span>${t}<small>${s}</small></span></a>`).join("")}</div></section>
     <section class="block"><div class="bhead"><h2>The research path</h2><p>${stages.length} stages, in the order most projects follow them.</p></div>
-      <ol class="path">${stages.map((p,i)=>{const pr=progress(p),done=!!pr&&pr.done===pr.total;return `<li><a href="#${p.id}" class="${done?"done":""}"><span class="pnum" aria-hidden="true">${done?"✓":i+1}</span><span class="pt"><b>${p.title}</b><span>${p.summary}</span></span><span class="pm"><span>${getParts(p).length} parts</span>${pr?`<span>${pr.done}/${pr.total} done</span>`:""}</span></a></li>`}).join("")}</ol></section>
+      <ol class="path">${stages.map((p,i)=>{const pr=progress(p),done=!!pr&&pr.done===pr.total;return `<li><a href="#${p.id}" class="${done?"done":""}" style="${cvar(p.id)}"><span class="pnum" aria-hidden="true">${done?"✓":i+1}</span><span class="pt"><b>${p.title}</b><span>${p.summary}</span></span><span class="pm"><span>${getParts(p).length} parts</span>${pr?`<span>${pr.done}/${pr.total} done</span>`:""}</span></a></li>`}).join("")}</ol></section>
     <section class="block"><div class="bhead"><h2>Quick picks for EEE students</h2><p>The sites you will open most often while writing an electrical or electronic engineering paper.</p></div>
       <div class="links">${eee.map(linkCard).join("")}</div></section>
     <section class="block"><div class="bhead"><h2>Reference</h2></div>
@@ -1633,7 +1696,9 @@ function route(){
   const id=routeIds.has(pid)?pid:"home", part=rest.join("-");
   const view=document.getElementById("view");
   FID=0;
+  view.style.setProperty("--c",`var(--c-${id})`);
   view.innerHTML=id==="home"?renderHome():renderPage(PAGES.find(p=>p.id===id),part);
+  if(id!=="home"){const pg=PAGES.find(p=>p.id===id),pts=getParts(pg),pt=pts.find(x=>x[0]===part)||pts[0];store.set("rc-last",{h:pt===pts[0]?id:id+"-"+pt[0],t:pg.title,s:pts.length>1?pt[1]:""})}
   renderNav(id);
   document.title=id==="home"?"Research Trail":ALL.find(p=>p.id===id).title+" · Research Trail";
   root.style.scrollBehavior="auto";window.scrollTo(0,0);root.style.scrollBehavior="";
