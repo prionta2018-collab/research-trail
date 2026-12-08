@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Research Trail</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="One place for every stage of research: getting started, methods, ethics and rules, writing, famous journals and publishing.">
 <link rel="canonical" href="https://prionta2018-collab.github.io/research-trail/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -21,6 +20,10 @@
 <meta name="twitter:title" content="Research Trail — A Student Research Guide">
 <meta name="twitter:description" content="A practical guide to research topics, methods, academic writing and publishing.">
 <meta name="twitter:image" content="https://prionta2018-collab.github.io/research-trail/social-preview.png">
+<meta property="og:image:alt" content="Research Trail: a clearer path through research, from your first question to publication.">
+<meta name="twitter:image:alt" content="Research Trail: a clearer path through research, from your first question to publication.">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -28,7 +31,7 @@
 body{margin:0}img{max-width:100%}
 /* Layout: a professional field guide. A deep-navy sidebar frames a white reading column; each page is split into short parts with tabs, one idea per screen. One blue accent; stage hues appear only on small icons. */
 :root{
-  --paper:#FFFFFF; --surface:#FFFFFF; --sunk:#F3F5F9; --ink:#172033; --muted:#4A5568; --faint:#6B7588;
+  --paper:#FFFFFF; --surface:#FFFFFF; --sunk:#F3F5F9; --ink:#172033; --muted:#4A5568; --faint:#596375;
   --line:#E2E6EE; --line-strong:#B8C1CF;
   --accent:#2E4FA8; --accent-ink:#FFFFFF; --accent-soft:#EAF0FB;
   --ok:#23784A; --ok-soft:#E8F4ED; --warn:#A8461C; --warn-soft:#FCEFE9;
@@ -154,8 +157,6 @@ main{min-width:0;padding-block:48px 40px;padding-left:max(16px,env(safe-area-ins
 .parts a:hover{color:var(--ink)}
 .parts a[aria-current="step"]{background:var(--surface);color:var(--ink);font-weight:700;box-shadow:var(--shadow)}
 .parts a[aria-current="step"] .pn{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.parthead{margin-bottom:28px}
-.parthead .eyebrow{display:block;margin-bottom:6px}
 
 .inshort{border-radius:var(--radius);background:color-mix(in srgb,var(--ok) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--ok) 26%,var(--line));padding:22px 24px;margin-bottom:44px}
 .inshort h2{font-family:var(--f-body);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ok);margin-bottom:12px}
@@ -297,7 +298,7 @@ td:first-child{font-weight:700;white-space:nowrap}
 .intro3>div{--k:var(--accent);padding:20px 22px;border-radius:14px;background:color-mix(in srgb,var(--k) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--k) 24%,var(--line))}
 .intro3>div:nth-child(2){--k:var(--c-start)}
 .intro3>div:nth-child(3){--k:var(--c-writing)}
-.intro3 h3{font-family:var(--f-body);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--k);margin-bottom:8px;font-weight:700}
+.intro3 h2{font-family:var(--f-body);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--k);margin-bottom:8px;font-weight:700}
 .intro3 p{color:var(--muted);line-height:1.65}
 .where{display:grid;grid-template-columns:1fr;gap:12px}
 @container (min-width:480px){.where{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -367,11 +368,11 @@ dl.gloss dd{margin:0;color:var(--muted);line-height:1.55}
 .rbody{border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:28px;display:flex;flex-direction:column;gap:24px;min-width:0}
 .rbody .count2{font-family:var(--f-mono);font-size:.76rem;color:var(--faint)}
 .rbody h4{font-size:1.35rem;margin-top:4px}
-.rsec h5{margin:0 0 6px;font-family:var(--f-body);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.rsec .rl{margin:0 0 6px;font-weight:700;font-family:var(--f-body);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
 .rsec p{line-height:1.7;max-width:62ch}
 .ryou{padding:18px 20px;border-radius:12px;background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 30%,var(--line))}
-.ryou h5{color:var(--ok)}
-.rnav{display:flex;justify-content:space-between;gap:10px;padding-top:6px;border-top:1px solid var(--line);padding-top:18px}
+.ryou .rl{color:var(--ok)}
+.rnav{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:18px}
 @media (max-width:820px){
   .reader{grid-template-columns:1fr}
   .rlist{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px}
@@ -430,6 +431,144 @@ h1[tabindex="-1"]:focus{outline:none}
 .totop{position:fixed;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;z-index:6}
 .totop:hover{color:var(--accent);border-color:var(--accent)}
 .toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:10px;font-size:.92rem;z-index:20}
+/* ---------- search, saved links, tools, field labels, progress, print ---------- */
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+[data-block]{scroll-margin-top:110px}
+.flash{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:8px;border-radius:14px;transition:outline-color 1.4s ease}
+@media (prefers-reduced-motion:reduce){.flash{transition:none}}
+.side-search{display:flex;align-items:center;gap:10px;width:100%;margin-top:16px;padding:9px 12px;border-radius:10px;border:1px solid var(--line-strong);background:rgba(255,255,255,.05);color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer;text-align:left}
+.side-search:hover{background:rgba(255,255,255,.1);color:var(--ink)}
+.side-search .ico{width:18px;height:18px}
+.side-search kbd{margin-left:auto;font-family:var(--f-mono);font-size:.7rem;padding:1px 6px;border-radius:5px;border:1px solid var(--line-strong);color:var(--faint)}
+.tools .row label{font-size:.84rem;color:var(--muted)}
+.side-select{font:inherit;font-size:.82rem;color:var(--ink);background:transparent;border:1px solid var(--line-strong);border-radius:9px;padding:5px 8px;max-width:150px}
+html.noscroll{overflow:hidden}
+.sdlg{position:fixed;inset:0;z-index:60;display:flex;justify-content:center;align-items:flex-start;padding:calc(env(safe-area-inset-top,0px) + 8vh) max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+.sdlg-back{position:absolute;inset:0;background:rgba(8,16,30,.55)}
+.sdlg-box{position:relative;width:min(720px,100%);max-height:min(80vh,760px);display:flex;flex-direction:column;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.3);overflow:hidden}
+.sdlg-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.sdlg-head>.ico{color:var(--faint)}
+.sdlg-head input{flex:1;min-width:0;font:inherit;font-size:1.08rem;border:0;outline:none;background:transparent;color:var(--ink);padding:6px 2px}
+.sdlg-body{overflow-y:auto;padding:6px 8px 12px;flex:1}
+.sdlg-foot{padding:9px 16px;border-top:1px solid var(--line);font-size:.8rem;color:var(--faint);display:flex;gap:16px;flex-wrap:wrap}
+@media (hover:none){.sdlg-foot{display:none}}
+.sgroup{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);padding:12px 10px 6px}
+.sr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px;border-radius:10px;text-decoration:none;color:var(--ink)}
+.sr .tile{width:34px;height:34px;border-radius:9px}
+.sr .tile .ico{width:18px;height:18px}
+.sr b{display:block;font-size:.98rem;line-height:1.35}
+.sr .ctx{display:block;font-size:.78rem;color:var(--faint);margin-top:1px}
+.sr .snip{display:block;font-size:.88rem;color:var(--muted);line-height:1.5;margin-top:4px}
+.sr .go{color:var(--faint);font-size:.9rem;padding-top:2px}
+.sr:hover,.sr[aria-selected="true"]{background:var(--accent-soft)}
+.sr mark{background:color-mix(in srgb,var(--accent) 22%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.sresults{border:1px solid var(--line);border-radius:14px;padding:6px;background:var(--surface)}
+.sempty{padding:20px 12px;color:var(--muted)}
+.sempty b{display:block;color:var(--ink);margin-bottom:4px}
+.chipsq{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chipq{font:inherit;font-size:.86rem;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);cursor:pointer}
+.chipq:hover{border-color:var(--accent);color:var(--accent)}
+.lkw{position:relative;display:flex;min-width:0}
+.lkw>.lk{flex:1}
+.lk .t{padding-right:30px}
+.star{position:absolute;top:12px;right:12px;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:0;background:transparent;color:var(--faint);cursor:pointer}
+.star:hover{background:var(--sunk);color:var(--accent)}
+.star .ico{width:19px;height:19px}
+.star[aria-pressed="true"]{color:var(--c-rules)}
+.star[aria-pressed="true"] .ico{fill:currentColor}
+.audchip{display:inline-flex;align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.04em;padding:3px 10px;border-radius:999px;background:var(--sunk);color:var(--muted);border:1px solid var(--line)}
+.audchip.eee{background:color-mix(in srgb,var(--c-start) 12%,var(--surface));color:var(--c-start);border-color:color-mix(in srgb,var(--c-start) 30%,var(--line))}
+.fold{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;border:1px dashed var(--line-strong);background:var(--sunk);color:var(--muted)}
+.fold .btn{margin-left:auto}
+.fieldpick{display:flex;flex-wrap:wrap;gap:8px}
+.fieldpick button{font:inherit;font-size:.92rem;padding:8px 15px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.fieldpick button:hover{border-color:var(--accent)}
+.fieldpick button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.overall{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 18px;padding:14px 18px;border-radius:14px;background:color-mix(in srgb,var(--ok) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--ok) 25%,var(--line))}
+.overall b{font-family:var(--f-display);font-size:1.12rem;font-variant-numeric:tabular-nums}
+.overall .track{flex:1;min-width:140px;height:10px;border-radius:99px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
+.overall .track i{display:block;height:100%;background:var(--ok)}
+.overall>span:last-child{color:var(--muted);font-size:.9rem}
+details.manage{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+details.manage summary,.tplfill summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details.manage summary::-webkit-details-marker,.tplfill summary::-webkit-details-marker{display:none}
+details.manage summary::after,.tplfill summary::after{content:"+";font-size:1.2rem;color:var(--faint);flex:none}
+details.manage[open] summary::after,.tplfill[open] summary::after{content:"−"}
+.manage-in{padding:0 18px 18px;display:flex;flex-direction:column;gap:12px}
+.manage-in>p{color:var(--muted);font-size:.93rem}
+.manage-in textarea{font-family:var(--f-mono);font-size:.8rem;width:100%;min-height:84px;margin-top:6px;padding:10px;border-radius:10px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink)}
+.rowbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn.danger{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+.btn.danger:hover{color:var(--warn);border-color:var(--warn)}
+.btn.sm{font-size:.8rem;padding:4px 10px}
+.confirm{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.9rem;color:var(--warn);font-weight:700}
+.checktools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tool{border:1px solid color-mix(in srgb,var(--c,var(--accent)) 22%,var(--line));border-radius:18px;background:color-mix(in srgb,var(--c,var(--accent)) 4%,var(--surface));padding:24px;display:flex;flex-direction:column;gap:20px}
+.fgrid{display:grid;grid-template-columns:1fr;gap:14px}
+@container (min-width:640px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fld label{font-size:.86rem;font-weight:700;color:var(--ink)}
+.fld input,.fld textarea{font:inherit;font-size:.95rem;width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink)}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.fld textarea{min-height:66px;resize:vertical}
+.fld.wide{grid-column:1/-1}
+.outbox{border-radius:14px;background:var(--surface);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:14px}
+.outbox h3,.smallcap{font-family:var(--f-body);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:0 0 4px;font-weight:700}
+.outbox p{line-height:1.6}
+.ex{color:var(--faint);font-style:italic}
+.ql{display:flex;flex-direction:column;gap:8px}
+.ql label{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;cursor:pointer;line-height:1.45}
+.ql input{accent-color:var(--ok);width:18px;height:18px;margin-top:2px;flex:none}
+.pq{display:flex;flex-direction:column;gap:10px}
+.pqrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
+.pqrow>span:first-child{flex:1;min-width:200px;line-height:1.45}
+.yn{display:inline-flex;border:1px solid var(--line-strong);border-radius:9px;overflow:hidden;flex:none}
+.yn button{font:inherit;font-size:.84rem;border:0;background:var(--surface);color:var(--ink);padding:6px 12px;cursor:pointer}
+.yn button+button{border-left:1px solid var(--line-strong)}
+.yn button[aria-pressed="true"]{color:var(--accent-ink);font-weight:700}
+.yn button[aria-pressed="true"][data-v="yes"]{background:var(--warn)}
+.yn button[aria-pressed="true"][data-v="no"]{background:var(--ok)}
+.yn button[aria-pressed="true"][data-v="unsure"]{background:var(--faint)}
+.risk{--k:var(--faint);display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:14px;background:color-mix(in srgb,var(--k) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--k) 30%,var(--line))}
+.risk.low{--k:var(--ok)} .risk.mid{--k:var(--c-rules)} .risk.high{--k:var(--warn)}
+.risk .cico{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;flex:none;background:color-mix(in srgb,var(--k) 18%,var(--surface));color:var(--k)}
+.risk .cico .ico{width:20px;height:20px}
+.risk b{display:block;font-size:1.06rem;margin-bottom:4px;color:var(--k)}
+.risk p{color:var(--ink);line-height:1.55}
+.tplfill{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:12px}
+.tplfill summary small{font-weight:400;color:var(--faint);margin-left:6px}
+.tplfill .fgrid{padding:0 18px 18px}
+.tpl pre .fv{background:color-mix(in srgb,var(--ok) 20%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.tpl pre .ph{color:var(--accent)}
+.tpl .bar2 .btns{display:flex;gap:6px;flex-wrap:wrap}
+.tpl .bar2{flex-wrap:wrap}
+.citebar{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+.verdicts{display:flex;flex-direction:column;gap:10px}
+.vrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;align-items:start;padding:14px 18px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.vchip{justify-self:start;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.vchip.ok{background:var(--ok-soft);color:var(--ok)}
+.vchip.depends{background:color-mix(in srgb,var(--c-rules) 14%,var(--surface));color:var(--c-rules)}
+.vchip.no{background:var(--warn-soft);color:var(--warn)}
+.vrow b{display:block;line-height:1.4}
+.vrow p{color:var(--muted);font-size:.93rem;margin-top:3px;line-height:1.55}
+@container (max-width:520px){.vrow{grid-template-columns:1fr;gap:8px}}
+.gloss-empty{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px;padding:18px;border:1px dashed var(--line-strong);border-radius:14px;color:var(--muted)}
+.nojs{max-width:640px;margin:0 auto 40px;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.nojs h1{margin-bottom:10px}
+@media print{
+  :root:root:root{--paper:#fff;--surface:#fff;--sunk:#f3f5f9;--ink:#111;--muted:#333;--faint:#555;--line:#ccc;--line-strong:#999;--accent:#1f3d8a;--accent-ink:#fff;--accent-soft:#eef2fb;--ok:#1f6b3f;--ok-soft:#eef7f1;--warn:#9a3a12;--warn-soft:#fbeee8;--hero-bg:#fff;--hero-grid:transparent;color-scheme:light}
+  aside,.topbar,.totop,.pager,.parts,.skip,.sdlg,.resume,.star,.btn,.ptabs,.filters,.rlist,.rnav,.fieldsec,.hint,.search,.manage,.toast,.tplfill,.tool .fgrid,.chipsq,.sitefoot .note{display:none!important}
+  .shell{display:block}
+  main{padding:0}
+  .wrap{max-width:none;padding:0}
+  body{background:#fff;font-size:11pt}
+  .fig,.panel,.pair,.steps li,.call,.lkw,.vrow,.outbox,.check label,.pqrow,tr{break-inside:avoid}
+  .tpl pre{max-height:none;overflow:visible}
+  .figscroll{overflow:visible}
+  .fig svg{min-width:0!important}
+  section.block{margin-bottom:24px}
+  .pagehero,.hero{background:none!important}
+}
 </style>
 </head>
 <body>
@@ -439,6 +578,7 @@ h1[tabindex="-1"]:focus{outline:none}
   <div class="head">
     <a class="brand" href="#home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 5 L19.5 16 L16 27 L12.5 16 Z" fill="var(--accent)"/><circle cx="16" cy="16" r="2" fill="var(--surface)"/></svg><b>Research Trail</b></a>
     <div class="mtools">
+      <button class="iconbtn" id="m-search" type="button" aria-label="Search the guide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4-4"/></svg></button>
       <button class="iconbtn" id="m-size" type="button" aria-label="Change text size">Aa</button>
       <button class="iconbtn" id="m-theme" type="button" aria-label="Change colour theme"></button>
     </div>
@@ -450,6 +590,7 @@ h1[tabindex="-1"]:focus{outline:none}
   <aside aria-label="Site navigation">
     <div class="side-head">
       <a class="brand" href="#home"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 5 L19.5 16 L16 27 L12.5 16 Z" fill="var(--accent)"/><circle cx="16" cy="16" r="2" fill="var(--surface)"/></svg><span class="bt"><b>Research Trail</b><small>Student research guide</small></span></a>
+      <button class="side-search" id="side-search" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4-4"/></svg><span>Search the guide</span><kbd class="kbdk">Ctrl K</kbd></button>
     </div>
     <div class="side-scroll">
       <div>
@@ -465,20 +606,30 @@ h1[tabindex="-1"]:focus{outline:none}
           <div class="seg" role="group" aria-label="Text size"><button type="button" data-size="m" style="font-size:.8rem">A</button><button type="button" data-size="l" style="font-size:.95rem">A</button><button type="button" data-size="xl" style="font-size:1.1rem">A</button></div></div>
         <div class="row"><span>Theme</span>
           <div class="seg" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div></div>
+        <div class="row"><label for="fieldsel">Your field</label><select id="fieldsel" class="side-select"><option value="all">All fields</option><option value="eee">EEE &amp; CS</option><option value="health">Health &amp; life</option><option value="social">Social sciences</option></select></div>
       </div>
     </div>
   </aside>
   <main>
+    <noscript><div class="wrap"><div class="nojs"><h1>Research Trail</h1><p>Research Trail is a free, step-by-step guide to doing research and getting it published. It needs JavaScript to show its pages, so please turn JavaScript on or open this page in an up-to-date browser.</p></div></div></noscript>
     <div class="wrap" id="view"></div>
     <div class="wrap">
       <footer class="sitefoot">
         <div><b>Research Trail</b><span>A free guide to doing research and publishing it, written for student researchers.</span></div>
-        <div><p>Every link opens the original website in a new tab. Rules, fees and policies change over time, so always confirm with your university, your funder and your target journal.</p><p class="note">Checklist ticks and reading settings are saved only in this browser. Last updated November 2026.</p></div>
+        <div><p>Every link opens the original website in a new tab. Rules, fees and policies change over time, so always confirm with your university, your funder and your target journal.</p><p>Found a broken link, or know a resource that belongs here? <a href="https://github.com/prionta2018-collab/research-trail/issues" target="_blank" rel="noopener noreferrer">Tell us on GitHub<span class="vh"> (opens in a new tab)</span></a>.</p><p class="note">Checklist ticks, saved links and settings are stored only in this browser. Last updated December 2026.</p></div>
       </footer>
     </div>
   </main>
 </div>
 <button class="totop" id="totop" type="button" aria-label="Back to top" hidden><svg class="ico" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="sdlg" id="sdlg" hidden>
+  <div class="sdlg-back" data-close></div>
+  <div class="sdlg-box" role="dialog" aria-modal="true" aria-label="Search Research Trail">
+    <div class="sdlg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4-4"/></svg><input id="sq" type="search" autocomplete="off" spellcheck="false" placeholder="Search the guide, papers and links…" aria-label="Search the guide, papers and links" aria-controls="sres"><button class="iconbtn" type="button" data-close aria-label="Close search">Esc</button></div>
+    <div class="sdlg-body" id="sres" role="listbox" aria-label="Search results"></div>
+    <div class="sdlg-foot"><span>↑ ↓ to move</span><span>Enter to open</span><span>Esc to close</span></div>
+  </div>
+</div>
 
 <script>
 /* ---------- helpers ---------- */
@@ -554,14 +705,14 @@ const FLOW=(steps)=>`<ol class="flow${steps.length>4?" v":""}">${steps.map(s=>`<
 function polarCaps(e,n){let z=[e];for(let k=0;k<n;k++){const nz=[];z.forEach(v=>{nz.push(2*v-v*v,v*v)});z=nz}return z.map(v=>1-v)}
 
 const FIGS={
-funnel:()=>FIG("From interest to research question",SV(640,320,520,"Funnel narrowing an area to a research question",A=>{
-  const W=y=>280-(y-20)*0.74, cls=["bs","bs","ba","bsolid"], names=["Area","Topic","Problem","Question"];
+funnel:()=>FIG("From interest to research question",SV(660,320,540,"Funnel narrowing an area to a research question",A=>{
+  const W=y=>240-(y-20)*0.62, cls=["bs","bs","ba","bsolid"], names=["Area","Topic","Problem","Question"];
   const right=[[["Renewable energy","tb"],["A broad field you care about","tm"]],[["Solar power electronics","tb"],["A part of it you can read up on","tm"]],[["PV converters lose efficiency at light load","tb"],["A specific weakness found in papers","tm"]],[["Can soft switching keep efficiency","tb"],["above 95% at 20% load?","tb"],["Specific, measurable, testable","tm"]]];
-  let s="";for(let i=0;i<4;i++){const y1=20+i*74,y2=y1+64,a=W(y1)/2,b=W(y2)/2;
-    s+=`<polygon points="${150-a},${y1} ${150+a},${y1} ${150+b},${y2} ${150-b},${y2}" class="${cls[i]}"/>`;
-    s+=T(150,y1+32,[[names[i],i===3?"ti":"tb"]]);
-    s+=`<path d="M${150+a+8} ${y1+32}H282" class="ln dash"/>`;
-    s+=T(296,y1+32,right[i],"start");}
+  let s="";for(let i=0;i<4;i++){const y1=20+i*74,y2=y1+64,a=W(y1)/2,b=W(y2)/2,mid=W(y1+32)/2;
+    s+=`<polygon points="${140-a},${y1} ${140+a},${y1} ${140+b},${y2} ${140-b},${y2}" class="${cls[i]}"/>`;
+    s+=T(140,y1+32,[[names[i],i===3?"ti":"tb"]]);
+    s+=`<path d="M${Math.round(140+mid+10)} ${y1+32}H288" class="ln dash"/>`;
+    s+=T(300,y1+32,right[i],"start");}
   return s;}),"Narrow a broad interest one step at a time until it becomes a question you can test. The example is from power electronics."),
 
 litsearch:()=>FIG("A literature search, step by step",FLOW([
@@ -651,7 +802,7 @@ gantt:()=>FIG("A typical one-year project plan",SV(680,340,560,"Gantt chart of a
   return s;}),"A typical 12-month final-year or master’s project. Your dates will differ, but notice two things: writing starts halfway through, not at the end, and hardware work overlaps with simulation."),
 
 /* paper key figures */
-"p-resnet":()=>FIG("Key idea, redrawn: the residual block",SV(370,360,300,"Residual block: input x passes through two layers and is added back via a shortcut",A=>`<g transform="translate(-120 0)">`+
+"p-resnet":()=>FIG("Key idea, redrawn: the residual block",SV(390,360,300,"Residual block: input x passes through two layers and is added back via a shortcut",A=>`<g transform="translate(-120 0)">`+
   T(240,20,[["x (input)","tb"]])+A("M240 32V50")+R(170,50,140,40,"bx")+T(240,70,[["Weight layer","tb"]])+A("M240 90V106")+R(205,106,70,28,"bs",8)+T(240,120,[["ReLU","tm"]])+A("M240 134V150")+R(170,150,140,40,"bx")+T(240,170,[["Weight layer","tb"]])+
   A("M240 190V222")+`<circle cx="240" cy="240" r="17" class="ba"/>`+T(240,240,[["+","ta"]])+A("M240 257V274")+R(205,274,70,28,"bs",8)+T(240,288,[["ReLU","tm"]])+A("M240 302V322")+T(240,342,[["F(x) + x (output)","tb"]])+
   A("M240 38H400V240H259","la","ha")+T(410,140,[["identity","ta"],["shortcut","ta"]],"start")+T(222,208,[["F(x)","tb"]],"end")+T(320,228,[["x","ta"]])+`</g>`),
@@ -662,7 +813,7 @@ gantt:()=>FIG("A typical one-year project plan",SV(680,340,560,"Gantt chart of a
     s+=A(`M${L[i]+94} ${Y[i]+20}H${Rr[i]-6}`,"la dash","ha");}
   s+=R(275,256,90,40,"bs")+T(320,276,[["Bottleneck","tb"]]);
   s+=A("M85 80L130 110")+A("M140 152L185 182")+A("M195 224L272 260")+A("M368 260L440 226")+A("M445 182L490 154")+A("M500 110L545 82");
-  s+=T(320,28,[["skip connections pass fine detail across","ta"]])+T(95,312,[["Contracting path: context","tm"]])+T(545,312,[["Expanding path: precise outline","tm"]]);
+  s+=T(320,28,[["skip connections pass fine detail across","ta"]])+T(20,312,[["Contracting path: context","tm"]],"start")+T(620,312,[["Expanding path: precise outline","tm"]],"end");
   return s;}),"Simplified redrawing of the U-Net idea (Fig. 1 in the paper). The left side shrinks the image to understand what is in it, the right side grows it back to draw precise outlines, and skip connections carry fine detail across."),
 "p-pandapower":()=>FIG("Key idea, redrawn: validating a new tool",SV(640,240,520,"Same network fed into new tool and reference tool, results compared",A=>
   R(20,88,170,64,"bs")+T(105,120,[["Same test network","tb"],["e.g. IEEE bus systems","tm"]])+
@@ -676,7 +827,7 @@ gantt:()=>FIG("A typical one-year project plan",SV(680,340,560,"Gantt chart of a
   [[40,null],[380,caps]].forEach(([x0,cv])=>{s+=`<path d="M${x0} 60V240H${x0+220}" class="ln"/><path d="M${x0} 150H${x0+220}" class="grid dash"/>`+T(x0-8,60,[["1","tm"]],"end")+T(x0-8,150,[["0.5","tm"]],"end")+T(x0-8,240,[["0","tm"]],"end");
     for(let i=0;i<8;i++){const c=cv?cv[i]:0.5,h=Math.max(2,c*180);s+=`<rect x="${x0+14+i*26}" y="${240-h}" width="16" height="${h}" rx="2" class="${cv?(c>0.5?"bok":"bs"):"ba"}"/>`}});
   s+=A("M270 150H338","la","ha")+T(304,136,[["polarize","ta"]]);
-  s+=T(150,266,[["Capacity 0.5 each","tm"]])+T(490,266,[["Send data on the green ones; freeze the rest","tm"]]);
+  s+=T(150,266,[["Capacity 0.5 each","tm"]])+T(490,266,[["Send data on the green ones;","tm"],["freeze the rest","tm"]]);
   return s;}),"Channel polarization for a binary erasure channel with erasure probability 0.5 and N = 8. The bar heights are calculated exactly from the recursion in the paper. Total capacity stays at 4 bits, but it collects in a few channels that are almost perfect."),
 "p-fiveg":()=>FIG("Key idea, redrawn: how the survey is organised",SV(640,300,520,"Requirements roof held up by three technology pillars",A=>
   `<polygon points="60,92 320,20 580,92" class="ba"/>`+T(320,66,[["5G requirements","tb"]])+
@@ -719,10 +870,11 @@ const CALLOUTS={
   "papers:six":[["key","What to copy","Copy the structure, figures and reasoning of good papers. Never copy their sentences."]],
   "papers:eee":[["warn","State your test conditions","Always give input voltage, load, switching frequency, temperature and instruments, so others can compare and repeat your results."]],
   "papers:template":[["tip","Write inside the template","Download the official IEEE template before you start and write in it from day one. Reformatting at the end takes days."]],
+  "papers:more":[["warn","Check your university’s journal list","Some universities and funders do not count papers in certain high-volume open-access journals. Check your approved list before submitting, especially to MDPI and similar publishers."]],
   "journals:fields":[["eee","Look at the specialist IEEE journals","Besides famous general journals, check the IEEE Transactions and Letters in your exact area, such as power electronics, smart grid or signal processing."]],
   "journals:compare":[["warn","Compare within one field only","Impact factors differ hugely between fields. A strong engineering journal may have a lower number than an average medical journal."]],
   "publishing:process":[["key","Rejection is normal","Most papers are rejected at least once. Use the reviews to improve the paper, then submit to a better-matched journal."]],
-  "publishing:choose":[["tip","Check fees and timing","Before you submit, look up the article fee (if any), the average time to first decision, and whether the journal accepts preprints."]],
+  "publishing:choose":[["tip","Check fees and timing","Before you submit, look up the article fee (if any), the average time to first decision, and whether the journal accepts preprints."],["warn","Turning a conference paper into a journal paper","IEEE has no single rule for how much must be new: each journal sets its own, and some expect most of the paper to be new. Always cite the conference version. <a href=\"https://comsoc.org/publications/journals/conference-paper-versus-journal-paper\" target=\"_blank\" rel=\"noopener noreferrer\">See IEEE ComSoc’s guidance<span class=\"vh\"> (opens in a new tab)</span></a>."]],
   "publishing:review":[["tip","Make the reviewer’s job easy","Answer every comment, quote the change you made, and give the page and line number."]],
   "publishing:open":[["eee","Sharing an IEEE paper","Check IEEE’s author posting policy before sharing your accepted manuscript on your website, a repository or arXiv."]],
   "publishing:after":[["tip","Update your profiles","Within a week of publication, add the paper to ORCID and Google Scholar and share the DOI link."]],
@@ -733,9 +885,9 @@ const callout=([t,h,x])=>`<div class="call call-${t}" role="note"><span class="c
 
 /* Which blocks and figures appear in each part of each page */
 const PARTS={
-  start:[["first","First steps",["fig:funnel","roadmap"]],["plan","Plan your time",["fig:gantt","timing"]],["search","Search",["fig:litsearch","search","discover"]],["question","Your question",["frameworks","guides"]],["funding","Funding & courses",["funding","learn"]],["check","Checklist",["check"]]],
-  essentials:[["types","Research types",["fig:types","types"]],["design","Study design",["fig:variables","design","methods"]],["stats","Statistics & software",["stats","software"]],["data","Data",["data","surveys"]],["check","Checklist",["check"]]],
-  rules:[["ethics","Ethics basics",["fig:ethics","core","ethics"]],["integrity","Integrity & authorship",["integrity","authorship","data-law"]],["plagiarism","Plagiarism & AI",["plagiarism","copyright","ai"]],["predatory","Predatory journals",["predatory","predatory-links"]],["check","Checklist",["check"]]],
+  start:[["first","First steps",["fig:funnel","roadmap"]],["plan","Plan your time",["fig:gantt","timing"]],["search","Search",["fig:litsearch","search","discover"]],["question","Your question",["frameworks","builder","guides"]],["funding","Funding & courses",["funding","learn"]],["check","Checklist",["check"]]],
+  essentials:[["types","Research types",["fig:types","types"]],["design","Study design",["fig:variables","design","methods"]],["stats","Statistics & software",["stats","software","eeetools"]],["data","Data",["data","surveys"]],["check","Checklist",["check"]]],
+  rules:[["ethics","Ethics basics",["fig:ethics","core","ethics"]],["integrity","Integrity & authorship",["integrity","authorship","data-law"]],["plagiarism","Plagiarism & AI",["plagiarism","copyright","ai","ai-uses"]],["predatory","Predatory journals",["predatory","checker","predatory-links"]],["check","Checklist",["check"]]],
   writing:[["structure","Structure",["fig:hourglass","imrad"]],["drafting","Drafting",["fig:order","order","reporting"]],["style","Style & references",["style","refs"]],["tools","Tools & figures",["tools","figures"]],["rejection","Avoid rejection",["mistakes","cta"]],["check","Checklist",["check"]]],
   papers:[["read","How to read",["fig:anatomy","howto","keshav"]],["six","The six papers",["cases"]],["types","Paper types",["types"]],["eee","EEE habits",["fig:ladder","eee","pairs"]],["template","Template",["ieee"]],["more","Free sources & checklist",["free","check"]]],
   journals:[["fields","By field",["list"]],["compare","Compare journals",["fig:quartile","rank"]]],
@@ -790,6 +942,7 @@ const PAGES=[
     ["FINER","Feasible, Interesting, Novel, Ethical, Relevant","Checking whether any question is worth pursuing"],
     ["SMART aims","Specific, Measurable, Achievable, Relevant, Time-bound","Writing project objectives"]
   ]},
+  {type:"qbuilder",id:"builder",title:"Build your research question",intro:"Fill in the five boxes. The problem statement, question, hypothesis and working title update as you type, and are saved in this browser."},
   {type:"links",id:"guides",title:"Guides for literature reviews and proposals",links:[
     L("UNC Writing Center: Literature Reviews","https://writingcenter.unc.edu/tips-and-tools/literature-reviews/","Clear explanation of what a literature review is and how to structure one."),
     L("Scribbr: Research process","https://www.scribbr.com/category/research-process/","Plain-language guides on questions, proposals and problem statements."),
@@ -868,6 +1021,20 @@ const PAGES=[
     L("NVivo","https://lumivero.com/products/nvivo/","Qualitative data analysis and coding."),
     L("Taguette","https://www.taguette.org","Free, open-source qualitative coding tool.")
   ]},
+  {type:"links",id:"eeetools",aud:"eee",title:"Simulation and design tools for EEE",intro:"Most EEE projects are simulated before anything is built. Many universities have campus licences for the paid tools.",links:[
+    L("MATLAB & Simulink","https://www.mathworks.com/products/matlab.html","Numerical computing, plus block-diagram simulation of control, power and signal systems in Simulink."),
+    L("GNU Octave","https://octave.org","Free, largely MATLAB-compatible language for numerical work."),
+    L("LTspice","https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html","Free SPICE circuit simulator with schematic capture and a waveform viewer."),
+    L("ngspice","https://ngspice.sourceforge.io","Open-source SPICE engine, also built into KiCad."),
+    L("PSIM","https://altair.com/psim","Power electronics and motor drive simulation."),
+    L("PSCAD","https://www.pscad.com","Electromagnetic transient (EMT) simulation of power systems."),
+    L("pandapower","https://www.pandapower.org","Free Python tool for power flow, optimal power flow and short-circuit studies."),
+    L("MATPOWER","https://matpower.org","Free MATLAB package for power flow and optimal power flow."),
+    L("KiCad","https://www.kicad.org","Free schematic capture and PCB design suite."),
+    L("GNU Radio","https://www.gnuradio.org","Free toolkit for software-defined radio and signal processing."),
+    L("COMSOL Multiphysics","https://www.comsol.com","Finite-element simulation of electromagnetic, thermal and coupled physics."),
+    L("Ansys","https://www.ansys.com","Electromagnetic, thermal and structural simulation, such as HFSS and Maxwell.")
+  ]},
   {type:"links",id:"data",title:"Find, store and share data",intro:"Follow the FAIR principles: data should be Findable, Accessible, Interoperable and Reusable.",links:[
     L("Google Dataset Search","https://datasetsearch.research.google.com","Search engine for datasets across the web."),
     L("Kaggle Datasets","https://www.kaggle.com/datasets","Community datasets, many with example notebooks."),
@@ -876,12 +1043,13 @@ const PAGES=[
     L("Our World in Data","https://ourworldindata.org","Cleaned global datasets with sources and charts."),
     L("re3data","https://www.re3data.org","Registry to find the right data repository for your field."),
     L("Zenodo","https://zenodo.org","Free repository from CERN that gives every upload a DOI."),
+    L("IEEE DataPort","https://ieee-dataport.org","IEEE’s data repository. Every dataset gets a DOI; some need a subscription to download."),
     L("Figshare","https://figshare.com","Share data, figures and code with a citable DOI."),
     L("Dryad","https://datadryad.org","Curated repository for research data underlying publications."),
     L("FAIR Principles","https://www.go-fair.org/fair-principles/","The guiding principles for good data management."),
     L("DMPTool","https://dmptool.org","Templates for writing a data management plan.")
   ]},
-  {type:"links",id:"surveys",title:"Collect data",links:[
+  {type:"links",id:"surveys",aud:"people",title:"Collect data",links:[
     L("LimeSurvey","https://www.limesurvey.org","Open-source survey platform."),
     L("Qualtrics","https://www.qualtrics.com","Advanced survey tool used by many universities."),
     L("Google Forms","https://forms.google.com","Quick, free questionnaires."),
@@ -902,7 +1070,7 @@ const PAGES=[
     {h:"Protect personal data",items:["Collect only what you need","Anonymise or pseudonymise","Store securely and follow GDPR, HIPAA or local law"]},
     {h:"Honest reporting",items:["No fabrication, falsification or plagiarism (FFP)","Report all outcomes, including null results","Declare funding and conflicts of interest"]}
   ]},
-  {type:"links",id:"ethics",title:"Ethics codes and human-subject rules",links:[
+  {type:"links",id:"ethics",aud:"people",title:"Ethics codes and human-subject rules",links:[
     L("Declaration of Helsinki","https://www.wma.net/policies-post/wma-declaration-of-helsinki/","World Medical Association principles for research involving humans."),
     L("The Belmont Report","https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html","Respect for persons, beneficence and justice."),
     L("US Common Rule (OHRP)","https://www.hhs.gov/ohrp/regulations-and-policy/regulations/common-rule/index.html","Federal policy for protecting human subjects."),
@@ -943,13 +1111,14 @@ const PAGES=[
     L("Turnitin","https://www.turnitin.com","Similarity checking used by universities."),
     L("iThenticate","https://www.ithenticate.com","The similarity checker publishers use."),
     L("Creative Commons Licences","https://creativecommons.org/share-your-work/cclicenses/","What CC BY, CC BY-NC and others allow."),
-    L("Sherpa Romeo","https://v2.sherpa.ac.uk/romeo/","Check a journal’s policy on sharing preprints and accepted manuscripts."),
+    L("Open Policy Finder (was Sherpa Romeo)","https://openpolicyfinder.jisc.ac.uk","Check a journal’s policy on sharing preprints and accepted manuscripts."),
     L("Copyright basics (US Copyright Office)","https://www.copyright.gov","Fair use and copyright explained.")
   ]},
   {type:"cols",id:"predatory",title:"Spotting predatory journals",panels:[
     {h:"Red flags",warn:true,items:["Unsolicited email inviting you to submit","Promise of peer review in days","Fees hidden until after acceptance","Fake or unverifiable impact factor","Very broad scope (“all sciences”)","Not indexed in DOAJ, Scopus or Web of Science","Editorial board with no verifiable affiliations"]},
     {h:"Checks before you submit",good:true,items:["Use the Think. Check. Submit. checklist","Confirm DOAJ listing for open-access journals","Look the journal up in Scopus Sources or Scimago","Read papers it has already published","Ask your supervisor or librarian"]}
   ]},
+  {type:"pcheck",id:"checker",title:"Quick check: is this journal safe?",intro:"Answer seven yes/no questions about a journal you are considering. Nothing you type is saved or sent anywhere."},
   {type:"links",id:"predatory-links",title:"Verification tools",links:[
     L("Think. Check. Submit.","https://thinkchecksubmit.org","Checklist to judge whether a journal is trustworthy."),
     L("DOAJ","https://doaj.org","Directory of vetted open-access journals."),
@@ -957,10 +1126,20 @@ const PAGES=[
     L("Think. Check. Attend.","https://thinkcheckattend.org","Same idea for conferences.")
   ]},
   {type:"links",id:"ai",title:"Using AI tools responsibly",intro:"Most publishers agree: AI cannot be an author, its use must be disclosed, and you are responsible for every word and reference.",links:[
-    L("COPE guidance on AI","https://publicationethics.org","Search “AI” for COPE’s position on authorship and AI tools."),
+    L("COPE: Authorship and AI tools","https://publicationethics.org/cope-position-statements/ai-author","AI tools cannot be authors, and you must say how you used them."),
     L("Nature Portfolio AI policy","https://www.nature.com/nature-portfolio/editorial-policies/ai","How Nature journals handle AI-generated text and images."),
-    L("ICMJE on AI","https://www.icmje.org/recommendations/","See section on AI-assisted technology."),
+    L("ICMJE: Use of AI by authors","https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html","What medical journals expect you to disclose about AI tools."),
+    L("IEEE: AI-generated content","https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/","Disclose any AI-generated text, figures, images or code in the acknowledgments."),
     L("Elsevier AI policy","https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals","Generative AI rules for Elsevier authors.")
+  ]},
+  {type:"verdicts",id:"ai-uses",title:"Using AI tools: what is usually OK",intro:"Policies differ between publishers and change often, so always read your target journal’s rules. This is the general picture.",rows:[
+    ["Polishing the grammar and wording of text you wrote","ok","Check the journal’s policy. Many ask you to say which tool you used."],
+    ["Brainstorming ideas or planning an outline","ok","Disclose it if the journal asks. You must still check every idea and claim yourself."],
+    ["Help writing or debugging code","ok","Test the code yourself. IEEE asks you to disclose AI-generated code as well as text."],
+    ["Generating text, figures or images for the paper","depends","Most publishers require disclosure, and some ban AI-generated images. Read the policy first."],
+    ["Listing an AI tool as an author","no","AI cannot take responsibility for the work, so COPE, ICMJE and IEEE all say it cannot be an author."],
+    ["Letting AI invent references, data or results","no","That is fabrication, which is research misconduct. Check every reference and number yourself."],
+    ["Pasting a manuscript you are reviewing into a public AI tool","no","It breaks the confidentiality of peer review. Most publishers forbid it."]
   ]},
   {type:"check",id:"check",title:"Stage 3 checklist",items:["Confirmed whether ethics approval is required","Submitted and received ethics approval","Prepared consent forms and information sheets","Completed research ethics training (e.g. CITI)","Registered the trial or review protocol (if applicable)","Agreed authorship and roles (CRediT) with the team","Checked data storage meets GDPR / HIPAA / local law"]}
 ]},
@@ -992,7 +1171,7 @@ const PAGES=[
     ["Title","Last, so it reflects the actual findings."],
     ["Revise in passes","Structure first, then clarity, then grammar, then formatting. Ask a colleague to read it cold."]
   ]},
-  {type:"links",id:"reporting",title:"Reporting guidelines by study type",intro:"Many journals require the matching checklist at submission. The EQUATOR Network lists hundreds.",links:[
+  {type:"links",id:"reporting",aud:"health",title:"Reporting guidelines by study type",intro:"Many journals require the matching checklist at submission. The EQUATOR Network lists hundreds.",links:[
     L("EQUATOR Network","https://www.equator-network.org","Find the right reporting guideline for any study design."),
     L("CONSORT","https://www.consort-spirit.org","Randomised controlled trials."),
     L("STROBE","https://www.strobe-statement.org","Observational studies: cohort, case-control, cross-sectional."),
@@ -1052,7 +1231,7 @@ const PAGES=[
     ["Copy the structure into your project","Use the “Do this in yours” line in each note, and the IEEE template in the Template part of this page."]
   ]},
   {type:"links",id:"keshav",title:"Background reading",links:[
-    L("How to Read a Paper (S. Keshav)","http://ccr.sigcomm.org/online/files/p83-keshavA.pdf","The two-page classic that describes the three-pass method."),
+    L("How to Read a Paper (S. Keshav)","https://dl.acm.org/doi/10.1145/1273445.1273458","The two-page classic that describes the three-pass method. Free in the ACM Digital Library."),
     L("IEEE Author Center","https://journals.ieeeauthorcenter.ieee.org","IEEE’s official guide to writing and submitting, with templates."),
     L("IEEE Templates","https://template-selector.ieee.org","Download the Word or LaTeX template for any IEEE journal or conference.")
   ]},
@@ -1065,13 +1244,13 @@ const PAGES=[
     ["Software / tool paper","8–12 pages","Why the tool is needed, how it is designed, proof that it gives correct results, how to get it","pandapower","IEEE Transactions on Power Systems, SoftwareX"],
     ["Foundational theory","Any length","A clear model, definitions, theorems and examples","Shannon 1948","IEEE Transactions on Information Theory"]
   ]},
-  {type:"cols",id:"eee",title:"EEE-specific habits reviewers look for",panels:[
+  {type:"cols",id:"eee",aud:"eee",title:"EEE-specific habits reviewers look for",panels:[
     {h:"Figures that prove your claims",items:["A block diagram or schematic before any equations","Component values on every schematic, or listed in a parameters table","Oscilloscope screenshots showing the scale (V/div, ms/div)","Simulated and measured results on the same axes","Efficiency or error plotted across the whole operating range, not just the best point"]},
     {h:"Tables reviewers expect",items:["A <b>design specifications</b> table: input/output voltage, power, switching frequency, and so on","A <b>parameters</b> table of component values and part numbers","A <b>comparison with prior work</b> table: your design next to 4–6 recent published ones","A <b>nomenclature</b> table if you use a lot of symbols (common in power systems papers)"]},
     {h:"Validation ladder",items:["Analysis or a mathematical model","Simulation (MATLAB/Simulink, PSIM, LTspice, PSCAD, Cadence)","Hardware prototype or hardware-in-the-loop (HIL) testing","Each step should agree with the one before. Explain any differences honestly"]},
     {h:"Formatting conventions",items:["IEEE reference style with numbered citations [1]","Section headings with Roman numerals: I. Introduction","Use SI units with a space before them: 48 V, 100 kHz, 96.2 %","Number every equation and define every symbol the first time you use it","Write the paper with the IEEE template from the start, not at the end"]}
   ]},
-  {type:"pairs",id:"pairs",title:"Weak vs strong: an EEE example",intro:"Imagine your project is a new DC-DC converter for solar panels. Here is how the six example papers would write each part.",rows:[
+  {type:"pairs",id:"pairs",aud:"eee",title:"Weak vs strong: an EEE example",intro:"Imagine your project is a new DC-DC converter for solar panels. Here is how the six example papers would write each part.",rows:[
     ["Title","A Study on DC-DC Converters for Solar Applications","A 97.1%-Efficient Interleaved Boost Converter With Soft Switching for 48 V Photovoltaic Systems"],
     ["First sentence of abstract","DC-DC converters are very important in today’s world.","Conventional boost converters for photovoltaic systems lose efficiency at light load because of hard-switching losses."],
     ["Gap statement","Not much work has been done on this topic.","Existing soft-switching designs [3]–[6] need an extra auxiliary switch, which increases cost and control complexity."],
@@ -1079,7 +1258,7 @@ const PAGES=[
     ["Result","The results were good.","Peak efficiency is 97.1% at 300 W and stays above 95% from 20% to 100% load, 1.8 points higher than [4]."],
     ["Limitation","(left out)","The prototype was tested at 25 °C only. Thermal behaviour at high ambient temperature is left for future work."]
   ]},
-  {type:"template",id:"ieee",title:"Your IEEE-style EEE paper template",text:`TITLE: [Method/Device] for [Application] With [Key Benefit]
+  {type:"template",id:"ieee",aud:"eee",title:"Your IEEE-style EEE paper template",text:`TITLE: [Method/Device] for [Application] With [Key Benefit]
    e.g. "A Soft-Switched Interleaved Boost Converter for 48 V PV Systems"
 
 ABSTRACT (150–250 words, one paragraph, no citations)
@@ -1132,7 +1311,7 @@ REFERENCES (IEEE style, numbered in order of first citation)
       2016, pp. 770–778.
 
 APPENDIX (long derivations, extra data)`},
-  {type:"links",id:"free",title:"Where EEE students find free papers",links:[
+  {type:"links",id:"free",aud:"eee",title:"Where EEE students find free papers",links:[
     L("arXiv: EESS","https://arxiv.org/archive/eess","Free preprints in signal processing, systems and control, image and audio processing."),
     L("arXiv: Information Theory","https://arxiv.org/list/cs.IT/recent","Communications and coding theory preprints."),
     L("IEEE Access","https://ieeeaccess.ieee.org","IEEE’s open-access journal covering all of EEE. Every paper is free to read."),
@@ -1183,7 +1362,7 @@ APPENDIX (long derivations, extra data)`},
     L("Springer Nature Journal Suggester","https://journalsuggester.springer.com","Springer, Nature and BMC journals."),
     L("Wiley Journal Finder","https://journalfinder.wiley.com","Wiley’s journal matching tool."),
     L("IEEE Publication Recommender","https://publication-recommender.ieee.org","IEEE journals and conferences."),
-    L("Taylor & Francis Journal Suggester","https://authorservices.taylorandfrancis.com","Use “Journal Suggester” to match T&F and Routledge journals."),
+    L("Taylor & Francis Journal Suggester","https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/","Paste your abstract to match Taylor & Francis and Routledge journals."),
     L("JANE","https://jane.biosemantics.org","Journal/Author Name Estimator for biomedical papers.")
   ]},
   {type:"table",id:"decisions",title:"What editorial decisions mean",cols:["Decision","Meaning","What to do"],rows:[
@@ -1205,8 +1384,8 @@ We believe this work suits [Journal name] because [link to the journal's scope o
 This manuscript is original, has not been published, and is not under consideration elsewhere. All authors have approved the submission and declare [no competing interests / the following interests: ...]. [The study was approved by ... (approval no. ...)].
 
 Suggested reviewers (optional):
-1. [Name, affiliation, email, expertise]
-2. [Name, affiliation, email, expertise]
+1. [Reviewer 1: name, affiliation, email, expertise]
+2. [Reviewer 2: name, affiliation, email, expertise]
 
 Thank you for your consideration.
 
@@ -1232,6 +1411,7 @@ We hope the revised manuscript is now suitable for publication.
 Sincerely,
 [Name], on behalf of all authors`},
   {type:"links",id:"preprints",title:"Preprint servers",intro:"Share your paper before peer review to get early feedback and a timestamp. Check your target journal accepts preprinted work (most do).",links:[
+    L("TechRxiv","https://www.techrxiv.org","IEEE’s preprint server for electrical engineering, computer science and related fields."),
     L("arXiv","https://arxiv.org","Physics, maths, CS, quantitative biology, finance, statistics."),
     L("bioRxiv","https://www.biorxiv.org","Biology preprints."),
     L("medRxiv","https://www.medrxiv.org","Health sciences preprints."),
@@ -1251,7 +1431,7 @@ Sincerely,
   {type:"links",id:"oa-links",title:"Open access resources",links:[
     L("DOAJ","https://doaj.org","Find reputable open-access journals, including no-fee ones."),
     L("Plan S / cOAlition S","https://www.coalition-s.org","Funder requirements for immediate open access."),
-    L("Sherpa Romeo","https://v2.sherpa.ac.uk/romeo/","What each journal lets you self-archive."),
+    L("Open Policy Finder (was Sherpa Romeo)","https://openpolicyfinder.jisc.ac.uk","What each journal lets you self-archive."),
     L("Unpaywall","https://unpaywall.org","Check whether a paper has a free legal copy."),
     L("Research4Life","https://www.research4life.org","Free or low-cost access for institutions in lower-income countries.")
   ]},
@@ -1290,6 +1470,7 @@ Sincerely,
     L("PubMed My NCBI","https://www.ncbi.nlm.nih.gov/myncbi/","Saved searches with email updates."),
     L("Feedly","https://feedly.com","Follow journal RSS feeds in one place."),
     L("Researcher App","https://www.researcher-app.com","Personalised feed from thousands of journals."),
+    L("JournalTOCs","https://www.journaltocs.ac.uk","Free email alerts when new issues of the journals you follow come out."),
     L("arXiv Listings","https://arxiv.org/list/cs/new","Daily new submissions by category.")
   ]},
   {type:"links",id:"notes",title:"Reading, notes and knowledge",links:[
@@ -1537,96 +1718,339 @@ const PAPERS=[
   ]}
 ];
 
+/* ---------- extra content: fill-in fields, citations and interactive tools ---------- */
+/* Fill-in fields for the templates: [token exactly as written in the text, label, example, wide box?] */
+const TPL_FIELDS={
+  cover:[["Editor's surname","Editor’s surname","e.g. Rahman"],["Title","Paper title","e.g. A Soft-Switched Boost Converter for 48 V PV Systems"],["Research Article","Article type","e.g. Research Article"],["Journal name","Journal","e.g. IEEE Access"],["One or two sentences on the problem and why it matters.","The problem, and why it matters","One or two sentences",1],["what you did","What you did","e.g. designed and tested a 500 W prototype"],["key result, with a number","Key result, with a number","e.g. peak efficiency reached 97.1%"],["why they matter to the journal's readers","Why it matters to the journal’s readers","e.g. could cut losses in rooftop PV systems",1],["link to the journal's scope or recent related papers","Why this journal","e.g. it recently published related work on PV converters",1],["no competing interests / the following interests: ...","Competing interests","e.g. no competing interests"],["The study was approved by ... (approval no. ...)","Ethics approval (or delete it from the letter)","e.g. The study was approved by … (approval no. …)"],["Reviewer 1: name, affiliation, email, expertise","Suggested reviewer 1 (optional)",""],["Reviewer 2: name, affiliation, email, expertise","Suggested reviewer 2 (optional)",""],["Your name","Your name",""],["Affiliation · ORCID","Affiliation and ORCID","e.g. Dept. of EEE, … · 0000-0000-0000-0000"]],
+  response:[["Editor","Editor’s surname","e.g. Rahman"],["ID","Manuscript ID","e.g. ACCESS-2026-12345"],["Title","Paper title",""],["Name","Your name",""]],
+  ieee:[["Method/Device","Method or device","e.g. Soft-Switched Interleaved Boost Converter"],["Application","Application","e.g. 48 V PV Systems"],["Key Benefit","Key benefit","e.g. 97% Peak Efficiency"]]
+};
+
+/* Citation formats for the six papers (IEEE style lives in PAPERS) */
+const CITES={
+  resnet:{apa:`He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (pp. 770–778). https://doi.org/10.1109/CVPR.2016.90`,
+bib:`@inproceedings{he2016deep,
+  author    = {He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},
+  title     = {Deep Residual Learning for Image Recognition},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {770--778},
+  year      = {2016},
+  doi       = {10.1109/CVPR.2016.90}
+}`},
+  unet:{apa:`Ronneberger, O., Fischer, P., & Brox, T. (2015). U-Net: Convolutional networks for biomedical image segmentation. In N. Navab, J. Hornegger, W. M. Wells, & A. F. Frangi (Eds.), Medical Image Computing and Computer-Assisted Intervention – MICCAI 2015 (Lecture Notes in Computer Science, Vol. 9351, pp. 234–241). Springer. https://doi.org/10.1007/978-3-319-24574-4_28`,
+bib:`@inproceedings{ronneberger2015unet,
+  author    = {Ronneberger, Olaf and Fischer, Philipp and Brox, Thomas},
+  title     = {{U-Net}: Convolutional Networks for Biomedical Image Segmentation},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention -- MICCAI 2015},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {9351},
+  pages     = {234--241},
+  publisher = {Springer},
+  year      = {2015},
+  doi       = {10.1007/978-3-319-24574-4_28}
+}`},
+  pandapower:{apa:`Thurner, L., Scheidler, A., Schäfer, F., Menke, J.-H., Dollichon, J., Meier, F., Meinecke, S., & Braun, M. (2018). pandapower—An open-source Python tool for convenient modeling, analysis, and optimization of electric power systems. IEEE Transactions on Power Systems, 33(6), 6510–6521. https://doi.org/10.1109/TPWRS.2018.2829021`,
+bib:`@article{thurner2018pandapower,
+  author  = {Thurner, Leon and Scheidler, Alexander and Sch{\\"a}fer, Florian and Menke, Jan-Hendrik and Dollichon, Julian and Meier, Friederike and Meinecke, Steffen and Braun, Martin},
+  title   = {pandapower---An Open-Source {Python} Tool for Convenient Modeling, Analysis, and Optimization of Electric Power Systems},
+  journal = {IEEE Transactions on Power Systems},
+  volume  = {33},
+  number  = {6},
+  pages   = {6510--6521},
+  year    = {2018},
+  doi     = {10.1109/TPWRS.2018.2829021}
+}`},
+  polar:{apa:`Arıkan, E. (2009). Channel polarization: A method for constructing capacity-achieving codes for symmetric binary-input memoryless channels. IEEE Transactions on Information Theory, 55(7), 3051–3073. https://doi.org/10.1109/TIT.2009.2021379`,
+bib:`@article{arikan2009channel,
+  author  = {Ar{\\i}kan, Erdal},
+  title   = {Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels},
+  journal = {IEEE Transactions on Information Theory},
+  volume  = {55},
+  number  = {7},
+  pages   = {3051--3073},
+  year    = {2009},
+  doi     = {10.1109/TIT.2009.2021379}
+}`},
+  fiveg:{apa:`Andrews, J. G., Buzzi, S., Choi, W., Hanly, S. V., Lozano, A., Soong, A. C. K., & Zhang, J. C. (2014). What will 5G be? IEEE Journal on Selected Areas in Communications, 32(6), 1065–1082. https://doi.org/10.1109/JSAC.2014.2328098`,
+bib:`@article{andrews2014what,
+  author  = {Andrews, Jeffrey G. and Buzzi, Stefano and Choi, Wan and Hanly, Stephen V. and Lozano, Angel and Soong, Anthony C. K. and Zhang, Jianzhong Charlie},
+  title   = {What Will {5G} Be?},
+  journal = {IEEE Journal on Selected Areas in Communications},
+  volume  = {32},
+  number  = {6},
+  pages   = {1065--1082},
+  year    = {2014},
+  doi     = {10.1109/JSAC.2014.2328098}
+}`},
+  shannon:{apa:`Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x`,
+bib:`@article{shannon1948mathematical,
+  author  = {Shannon, Claude E.},
+  title   = {A Mathematical Theory of Communication},
+  journal = {Bell System Technical Journal},
+  volume  = {27},
+  number  = {3},
+  pages   = {379--423},
+  year    = {1948},
+  doi     = {10.1002/j.1538-7305.1948.tb01338.x}
+}`}
+};
+
+/* Research question builder: [key, label, example] */
+const QB=[["system","System or group you will study","a 48 V rooftop PV boost converter"],["problem","The problem you noticed","low efficiency at light load"],["method","Your proposed method or change","zero-voltage soft switching"],["metric","How you will measure success","efficiency at 20% load"],["target","Target or comparison","above 95%, compared with a hard-switched design"]];
+const FINER=[["f","Feasible","I have the time, equipment, data and skills"],["i","Interesting","It matters to me, my supervisor and others"],["n","Novel","I could not find a paper that already answers it"],["e","Ethical","It needs no approval, or I can get approval"],["r","Relevant","It helps solve a real problem for someone"]];
+
+/* Predatory journal quick check: each “Yes” is a red flag */
+const PQ=["Did the journal email you first, inviting you to submit?","Does it promise peer review or publication within a few days?","Are the fees unclear, or only shown after acceptance?","Is it missing from DOAJ (if open access), Scopus and Web of Science?","Is its scope extremely broad, such as “all of science and engineering”?","Can you not verify its editors, or are they not experts in the field?","Does its website show a fake or unclear “impact factor”?"];
+
+/* ---------- utilities ---------- */
+const norm=s=>String(s||"").toLowerCase().replace(/ı/g,"i").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘]/g,"'");
+const slug=s=>norm(s).replace(/&/g," ").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+const strip=s=>String(s||"").replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&nbsp;/g," ").replace(/\s+/g," ").trim();
+const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s),c=>c.charCodeAt(0)));
+const NEWTAB='<span class="vh"> (opens in a new tab)</span>';
+const extBtn=(u,inner,cls="btn")=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${inner}${NEWTAB}</a>`;
+const objOr=v=>v&&typeof v==="object"&&!Array.isArray(v)?v:{};
+const MAC=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent||"");
+
 const ALL=[{id:"home",num:"00",title:"Overview",short:"Home"},...PAGES];
 const routeIds=new Set(ALL.map(p=>p.id));
+const pageOf=id=>PAGES.find(p=>p.id===id);
+const TPL={};PAGES.forEach(p=>p.blocks.forEach(b=>{if(b.type==="template")TPL[b.id]=b}));
 
 /* ---------- storage (best effort) ---------- */
 const store={get(k){try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let ticks=store.get("rc-ticks")||{};
-function progress(p){if(!p.blocks)return null;const c=p.blocks.find(b=>b.type==="check");if(!c)return null;const done=c.items.filter((_,i)=>ticks[p.id+":"+i]).length;return{done,total:c.items.length}}
+let ticks=objOr(store.get("rc-ticks"));
+let saved=new Set((Array.isArray(store.get("rc-saved"))?store.get("rc-saved"):[]).filter(u=>typeof u==="string"));
+let tplVals=objOr(store.get("rc-tpl"));
+let qb=objOr(store.get("rc-qb"));
+let citeStyle=["ieee","apa","bib"].includes(store.get("rc-cite"))?store.get("rc-cite"):"ieee";
+let pqAns={},pqName="";
+const unfolded=new Set();
+function progress(p){if(!p||!p.blocks)return null;const c=p.blocks.find(b=>b.type==="check");if(!c)return null;const done=c.items.filter((_,i)=>ticks[p.id+":"+i]).length;return{done,total:c.items.length}}
+function totals(){let done=0,total=0;PAGES.forEach(p=>{const pr=progress(p);if(pr){done+=pr.done;total+=pr.total}});return{done,total}}
 
 /* ---------- reading settings ---------- */
 const root=document.documentElement;
 const hostTheme=root.getAttribute("data-theme");
-let size=store.get("rc-size")||"m", theme=store.get("rc-theme")||"auto";
+let size=["m","l","xl"].includes(store.get("rc-size"))?store.get("rc-size"):"m";
+let theme=["auto","light","dark"].includes(store.get("rc-theme"))?store.get("rc-theme"):"auto";
+const FIELDS=[["all","All fields"],["eee","EEE & CS"],["health","Health & life sciences"],["social","Social sciences"]];
+let field=FIELDS.some(f=>f[0]===store.get("rc-field"))?store.get("rc-field"):"all";
+const FIELD_JOURNAL={all:"Engineering & Energy",eee:"Engineering & Energy",health:"Medicine & Health",social:"Social Sciences & Economics"};
+const AUD={people:["For studies with people","studies that involve people or animals"],health:["Mainly health & life sciences","health and life-science research"],eee:["EEE focus","electrical and electronic engineering"]};
+const FIELD_AUD={eee:["eee"],health:["health","people"],social:["people"]};
+const audVisible=a=>!a||field==="all"||(FIELD_AUD[field]||[]).includes(a);
+function themeColor(){let m=document.querySelector('meta[name="theme-color"]');if(!m){m=document.createElement("meta");m.name="theme-color";document.head.appendChild(m)}const v=getComputedStyle(root).getPropertyValue("--side-bg").trim();if(v)m.setAttribute("content",v)}
 function applySettings(){
   if(size==="m")root.removeAttribute("data-size");else root.setAttribute("data-size",size);
   if(theme==="auto"){hostTheme?root.setAttribute("data-theme",hostTheme):root.removeAttribute("data-theme")}else root.setAttribute("data-theme",theme);
   document.querySelectorAll("button[data-size]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.size===size));
   document.querySelectorAll("[data-theme-set]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.themeSet===theme));
+  document.querySelectorAll("[data-field]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.field===field));
+  const fs=document.getElementById("fieldsel");if(fs)fs.value=field;
   const mt=document.getElementById("m-theme");mt.innerHTML=icon(theme==="dark"?"moon":theme==="light"?"sun":"auto");mt.title="Theme: "+theme;
-  store.set("rc-size",size);store.set("rc-theme",theme);
+  store.set("rc-size",size);store.set("rc-theme",theme);store.set("rc-field",field);
+  themeColor();
 }
 document.querySelectorAll("button[data-size]").forEach(b=>b.addEventListener("click",()=>{size=b.dataset.size;applySettings()}));
 document.querySelectorAll("[data-theme-set]").forEach(b=>b.addEventListener("click",()=>{theme=b.dataset.themeSet;applySettings()}));
 document.getElementById("m-size").addEventListener("click",()=>{size={m:"l",l:"xl",xl:"m"}[size];applySettings();toast("Text size: "+{m:"normal",l:"large",xl:"extra large"}[size])});
 document.getElementById("m-theme").addEventListener("click",()=>{theme={auto:"light",light:"dark",dark:"auto"}[theme];applySettings();toast("Theme: "+theme)});
+try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",themeColor)}catch(e){}
+function setField(k){if(!FIELDS.some(f=>f[0]===k))return;field=k;applySettings();route({force:true,keepScroll:true});toast("Your field: "+FIELDS.find(f=>f[0]===k)[1])}
 
 /* ---------- renderers ---------- */
-const linkCard=l=>`<a class="lk" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer"><span class="t">${esc(l.n)}${PICKS.has(l.u)?'<span class="pick">Top pick</span>':""}</span><span class="d">${esc(l.d)}</span><span class="u">${esc(host(l.u))}</span></a>`;
+const STAR="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z";
+const starBtn=(u,n)=>`<button class="star" type="button" data-save="${esc(u)}" aria-pressed="${saved.has(u)}" aria-label="Save ${esc(n)}" title="Save to your list"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR}"/></svg></button>`;
+const linkCard=l=>`<div class="lkw"><a class="lk" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer"><span class="t">${esc(l.n)}${PICKS.has(l.u)?'<span class="pick">Top pick</span>':""}</span><span class="d">${esc(l.d)}</span><span class="u">${esc(host(l.u))}</span>${NEWTAB}</a>${starBtn(l.u,l.n)}</div>`;
+const audChip=a=>`<span class="audchip${a==="eee"?" eee":""}">${AUD[a][0]}</span>`;
 
-let curPaper=store.get("rc-paper")||"resnet"; if(!PAPERS.some(x=>x.id===curPaper))curPaper="resnet";
-let curNote=0;
+let curPaper=store.get("rc-paper");if(!PAPERS.some(x=>x.id===curPaper))curPaper="resnet";
+let curNote=0,curSub="";
 
+function blockHead(b){return b.title?`<div class="bhead">${b.aud?audChip(b.aud):""}<h2>${b.title}</h2>${b.intro?`<p>${b.intro}</p>`:""}</div>`:""}
 function renderBlock(p,b){
-  const head=b.title?`<div class="bhead"><h2>${b.title}</h2>${b.intro?`<p>${b.intro}</p>`:""}</div>`:"";
+  const key=p.id+":"+b.id, open=`<section class="block" data-block="${key}">`;
+  if(b.aud&&!audVisible(b.aud)&&!unfolded.has(key))
+    return `${open}<div class="bhead">${audChip(b.aud)}<h2>${b.title}</h2></div><div class="fold"><span>This section is mainly for ${AUD[b.aud][1]}, so it is folded for your field.</span><button class="btn" type="button" data-unfold="${key}">Show it</button></div></section>`;
+  const head=blockHead(b);
   let body="";
   switch(b.type){
     case "links":body=`<div class="links">${b.links.map(linkCard).join("")}</div>`;break;
     case "steps":body=`<ol class="steps">${b.items.map(([t,d])=>`<li><div><b>${t}</b><span>${d}</span></div></li>`).join("")}</ol>`;break;
     case "table":body=`<div class="tbl"><table><thead><tr>${b.cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;break;
     case "cols":body=`<div class="cols">${b.panels.map(x=>`<div class="panel${x.warn?" warn":""}${x.good?" good":""}"><h3>${x.warn?icon("alert"):x.good?icon("good"):""}${x.h}</h3><ul class="notes">${x.items.map(i=>`<li>${i}</li>`).join("")}</ul></div>`).join("")}</div>`;break;
-    case "template":body=`<div class="tpl"><div class="bar2"><span>Replace the [brackets] with your details</span><button class="btn" type="button" data-copy="${b.id}">Copy text</button></div><pre id="tpl-${b.id}">${esc(b.text)}</pre></div>`;break;
+    case "template":body=renderTemplate(b);break;
+    case "verdicts":body=`<div class="verdicts">${b.rows.map(([u,v,n])=>`<div class="vrow"><span class="vchip ${v}">${{ok:"Usually OK",depends:"Depends",no:"Not OK"}[v]}</span><div><b>${u}</b><p>${n}</p></div></div>`).join("")}</div>`;break;
     case "gloss":{const items=[...b.items].sort((a,c)=>a[0].localeCompare(c[0]));
-      body=`<div class="gfilter"><label class="eyebrow" for="gq">Find a term</label><input id="gq" type="search" placeholder="e.g. DOI, impact factor" autocomplete="off"></div><dl class="gloss" id="gl">${items.map(([t,d])=>`<div data-k="${esc((t+" "+d).toLowerCase())}"><dt>${t}</dt><dd>${d}</dd></div>`).join("")}</dl>`;break;}
+      body=`<div class="gfilter"><label class="eyebrow" for="gq">Find a term</label><input id="gq" type="search" placeholder="e.g. DOI, impact factor" autocomplete="off"></div><dl class="gloss" id="gl">${items.map(([t,d])=>`<div data-k="${esc(norm(t+" "+d))}" data-slug="${slug(t)}"><dt>${t}</dt><dd>${d}</dd></div>`).join("")}</dl><div class="gloss-empty" id="gl-empty" role="status" hidden></div>`;break;}
     case "pairs":body=`<div class="pairs">${b.rows.map(([k,w,g])=>`<div class="pair"><div class="pk">${k}</div><div class="pv"><div class="pw"><em>✗ Weak</em>${w}</div><div class="pg"><em>✓ Strong</em>${g}</div></div></div>`).join("")}</div>`;break;
-    case "cta":return `<section class="block"><a class="cta" href="#${b.to}" style="${cvar(b.to)}"><span class="tile lg">${icon(b.to)}</span><span><b>${b.title}</b><span>${b.text}</span></span><span class="arrow">→</span></a></section>`;
+    case "cta":return `<section class="block" data-block="${key}"><a class="cta" href="#${b.to}" style="${cvar(b.to)}"><span class="tile lg">${icon(b.to)}</span><span><b>${b.title}</b><span>${b.text}</span></span><span class="arrow">→</span></a></section>`;
+    case "qbuilder":body=renderQB();break;
+    case "pcheck":body=renderPC();break;
     case "papers":body=`<p class="note" style="margin-bottom:16px">Suggested order: ResNet → U-Net → pandapower → Polar codes → 5G survey → Shannon. All six are free to read.</p>
-      <div class="ptabs" role="tablist" aria-label="Choose a paper">${PAPERS.map(x=>`<button type="button" role="tab" aria-selected="${x.id===curPaper}" data-paper="${x.id}"><b>${x.short}</b><small>${x.type}</small></button>`).join("")}</div>
-      <div id="case" role="tabpanel">${renderCase(PAPERS.find(x=>x.id===curPaper))}</div>`;break;
+      <div class="ptabs" role="tablist" aria-label="Choose a paper">${PAPERS.map(x=>`<button type="button" role="tab" id="tab-${x.id}" aria-controls="case" aria-selected="${x.id===curPaper}" tabindex="${x.id===curPaper?0:-1}" data-paper="${x.id}"><b>${x.short}</b><small>${x.type}</small></button>`).join("")}</div>
+      <div id="case" role="tabpanel" aria-labelledby="tab-${curPaper}">${renderCase(PAPERS.find(x=>x.id===curPaper))}</div>`;break;
     case "check":{const pr=progress(p);
-      return `<section class="block"><div class="bhead checkhead"><h2>${b.title}</h2><span class="pbar"><span class="track"><i id="pbi" style="width:${pr.done/pr.total*100}%"></i></span><span id="pc">${pr.done} of ${pr.total} done</span></span></div>
+      return `${open}<div class="bhead checkhead"><h2>${b.title}</h2><span class="checktools"><span class="pbar"><span class="track"><i id="pbi" style="width:${pr.done/pr.total*100}%"></i></span><span id="pc">${pr.done} of ${pr.total} done</span></span><span id="resetwrap">${resetBtn()}</span></span></div>
       <div class="check">${b.items.map((it,i)=>`<label><input type="checkbox" id="ck-${p.id}-${i}" data-k="${p.id}:${i}" ${ticks[p.id+":"+i]?"checked":""}><span>${it}</span></label>`).join("")}</div></section>`;}
-    case "journals":return `<section class="block"><div class="bhead"><h2>Journals and conferences by field</h2><p>${JOURNALS.reduce((a,g)=>a+g.items.length,0)} venues. Engineering &amp; Energy is shown first; choose any field, or show all.</p></div>
-      <div class="filters" role="group" aria-label="Filter by field">${JOURNALS.map((g,i)=>`<button type="button" aria-pressed="${i===6}" data-f="${esc(g.f)}">${esc(g.f)}</button>`).join("")}<button type="button" aria-pressed="false" data-f="all">Show all</button></div>
-      ${JOURNALS.map((g,i)=>`<div class="jg" data-f="${esc(g.f)}" style="margin-bottom:40px" ${i===6?"":"hidden"}><h3>${esc(g.f)}</h3><div class="links">${g.items.map(linkCard).join("")}</div></div>`).join("")}</section>`;
+    case "journals":{const def=curJField(),n=JOURNALS.reduce((a,g)=>a+g.items.length,0);
+      return `${open}<div class="bhead"><h2>Journals and conferences by field</h2><p id="jsub">${jsub(def,n)}</p></div>
+      <div class="filters" role="group" aria-label="Filter by field">${JOURNALS.map(g=>`<button type="button" aria-pressed="${g.f===def}" data-f="${esc(g.f)}">${esc(g.f)}</button>`).join("")}<button type="button" aria-pressed="${def==="all"}" data-f="all">Show all</button></div>
+      ${JOURNALS.map(g=>`<div class="jg" data-f="${esc(g.f)}" style="margin-bottom:40px" ${def==="all"||g.f===def?"":"hidden"}><h3>${esc(g.f)}</h3><div class="links">${g.items.map(linkCard).join("")}</div></div>`).join("")}</section>`;}
   }
-  return `<section class="block">${head}${body}</section>`;
+  return `${open}${head}${body}</section>`;
 }
+const resetBtn=()=>`<button class="btn sm" type="button" id="resetbtn">Reset</button>`;
+function fieldFromSlug(s){if(s==="all")return "all";const g=JOURNALS.find(g=>slug(g.f)===s);return g?g.f:""}
+function curJField(){return fieldFromSlug(curSub)||FIELD_JOURNAL[field]||"Engineering & Energy"}
+const jsub=(def,n)=>`${n} venues. ${def==="all"?"All fields are shown":esc(def)+" is shown"}; choose any field, or show all.`;
 
+/* templates with fill-in fields */
+function tplFill(text,fields,html){
+  const fset=new Set((fields||[]).map(f=>f[0]));
+  return text.split(/(\[[^\]]+\])/).map(seg=>{const m=seg.match(/^\[([^\]]+)\]$/);
+    if(!m||/^\d+$/.test(m[1]))return html?esc(seg):seg;
+    const v=fset.has(m[1])?String(tplVals[m[1]]||"").trim():"";
+    if(!html)return v||seg;
+    return v?`<mark class="fv">${esc(v)}</mark>`:`<span class="ph">${esc(seg)}</span>`;}).join("");
+}
+function canDownload(){try{return window.top===window}catch(e){return false}}
+function renderTemplate(b){
+  const f=TPL_FIELDS[b.id]||[];
+  const form=f.length?`<details class="tplfill"${f.some(x=>tplVals[x[0]])?" open":""}><summary><span>Fill in your details <small>optional · saved in this browser</small></span></summary><div class="fgrid">${f.map(([tok,label,ph,wide])=>{const id=`tf-${b.id}-${slug(tok)}`;return `<div class="fld${wide?" wide":""}"><label for="${id}">${label}</label>${wide?`<textarea id="${id}" data-tok="${esc(tok)}" placeholder="${esc(ph||"")}">${esc(tplVals[tok]||"")}</textarea>`:`<input id="${id}" data-tok="${esc(tok)}" placeholder="${esc(ph||"")}" value="${esc(tplVals[tok]||"")}">`}</div>`}).join("")}</div></details>`:"";
+  const tex=b.id==="ieee"?`<button class="btn" type="button" data-tex="1">Copy LaTeX</button>${canDownload()?`<button class="btn" type="button" data-dltex="1">Download .tex</button>`:""}`:"";
+  const dl=canDownload()?`<button class="btn" type="button" data-dl="${b.id}">Download .txt</button>`:"";
+  return `${form}<div class="tpl"><div class="bar2"><span>${f.length?"Your details are highlighted. Edit the rest by hand.":"Replace the [brackets] with your details"}</span><span class="btns"><button class="btn" type="button" data-copy="${b.id}">Copy text</button>${tex}${dl}</span></div><pre id="tpl-${b.id}">${tplFill(b.text,f,true)}</pre></div>`;
+}
+const TEXMAP={"\\":"\\textbackslash{}","&":"\\&","%":"\\%","$":"\\$","#":"\\#","_":"\\_","{":"\\{","}":"\\}","~":"\\textasciitilde{}","^":"\\textasciicircum{}"};
+const texEsc=s=>String(s).replace(/[\\&%$#_{}~^]/g,c=>TEXMAP[c]);
+function texSkeleton(){
+  const v=k=>String(tplVals[k]||"").trim(),m=v("Method/Device"),a=v("Application"),k=v("Key Benefit");
+  const title=m||a?`${m||"Method"} for ${a||"Application"}${k?` With ${k}`:""}`:"Your Paper Title";
+  return `\\documentclass[journal]{IEEEtran}
+\\usepackage{amsmath,amssymb,graphicx,cite}
+\\usepackage[hidelinks]{hyperref}
+
+\\begin{document}
+
+\\title{${texEsc(title)}}
+\\author{Your Name and Co-author Name}% add affiliations with \\thanks{}
+\\maketitle
+
+\\begin{abstract}
+% 150--250 words, one paragraph, no citations:
+% problem, what is new, method, results with numbers, impact.
+\\end{abstract}
+
+\\begin{IEEEkeywords}
+keyword one, keyword two, keyword three, keyword four
+\\end{IEEEkeywords}
+
+\\section{Introduction}
+% Context [1]--[3]. Existing approaches and their limits [4]--[10].
+% The gap in one sentence. "In this paper, we propose..." Contributions. Outline.
+
+\\section{System Description}
+% Block diagram (Fig. 1) and circuit schematic. Operating principle.
+
+\\section{Analysis and Design}
+% Equations with every symbol defined. Design procedure.
+% Table I: design specifications. Table II: component values.
+
+\\section{Simulation Results}
+% Tool and model details. Key waveforms.
+
+\\section{Experimental Results}
+% Prototype photo, test setup, measured waveforms, efficiency curve.
+
+\\section{Comparison and Discussion}
+% Table III: comparison with recent published designs. Limitations.
+
+\\section{Conclusion}
+
+\\appendices
+\\section{Derivations}
+
+\\section*{Acknowledgment}
+% Funding. IEEE asks you to disclose any AI-generated content here.
+
+\\bibliographystyle{IEEEtran}
+\\bibliography{references}
+
+\\end{document}
+`}
+
+/* research question builder */
+const qbClean=v=>String(v||"").trim().replace(/[.?!\s]+$/,"");
+const qbVal=k=>qbClean(qb[k]);
+const qbEx=k=>QB.find(x=>x[0]===k)[2];
+const capf=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const qbParts=f=>[["Problem statement",`${f("system",1)} suffers from ${f("problem")}.`],["Research question",`Can ${f("method")} improve ${f("metric")} in ${f("system")}, reaching ${f("target")}?`],["Hypothesis",`Using ${f("method")} in ${f("system")} will improve ${f("metric")} to ${f("target")}.`],["Working title",`${f("method",1)} to improve ${f("metric")} in ${f("system")}`]];
+function qbHTML(){const any=QB.some(([k])=>qbVal(k));
+  const f=(k,c)=>{const v=qbVal(k),s=c?capf(v||qbEx(k)):(v||qbEx(k));return v?esc(s):`<span class="ex">${esc(s)}</span>`};
+  return `${any?"":`<p class="note">Showing an example. Type in the boxes to build your own.</p>`}${qbParts(f).map(([h,t])=>`<div><h3>${h}</h3><p>${t}</p></div>`).join("")}`}
+function qbText(){const f=(k,c)=>{const s=qbVal(k)||qbEx(k);return c?capf(s):s};return qbParts(f).map(([h,t])=>`${h}: ${t}`).join("\n")}
+function renderQB(){return `<div class="tool"><div class="fgrid">${QB.map(([k,l,ex])=>`<div class="fld${k==="target"?" wide":""}"><label for="qb-${k}">${l}</label><input id="qb-${k}" data-qb="${k}" placeholder="e.g. ${esc(ex)}" value="${esc(qb[k]||"")}"></div>`).join("")}</div>
+  <div class="outbox" id="qb-out" aria-live="polite">${qbHTML()}</div>
+  <div><h3 class="smallcap">Check it with FINER</h3><div class="ql">${FINER.map(([k,l,d])=>`<label><input type="checkbox" data-finer="${k}" ${qb["finer-"+k]?"checked":""}><span><b>${l}:</b> ${d}</span></label>`).join("")}</div></div>
+  <div class="rowbtns"><button class="btn primary" type="button" id="qb-copy">Copy question and title</button><button class="btn" type="button" id="qb-clear">Clear</button></div></div>`}
+
+/* predatory journal quick check */
+function pqResult(){const vals=Object.values(pqAns),yes=vals.filter(v=>v==="yes").length,unsure=vals.filter(v=>v==="unsure").length,n=vals.length;
+  let cls="none",t="Answer the questions above",d=`Each “Yes” is a red flag. ${n} of ${PQ.length} answered.`;
+  if(yes>=3){cls="high";t="High risk: this looks like a predatory journal";d=`${yes} red flags. Do not submit. Ask your supervisor or librarian first.`}
+  else if(yes>=1){cls="mid";t="Be careful";d=`${yes} red flag${yes>1?"s":""}${unsure?` and ${unsure} unknown`:""}. Look the journal up below and ask your supervisor before submitting.`}
+  else if(n===PQ.length&&!unsure){cls="low";t="No red flags found";d="That is a good sign. Still confirm it is indexed, and read a few of its recent papers."}
+  else if(n){t="No red flags so far";d=`${n} of ${PQ.length} answered${unsure?`, ${unsure} not sure`:""}. Answer the rest to finish the check.`}
+  return `<div class="risk ${cls}" role="status"><span class="cico">${icon(cls==="high"?"alert":cls==="low"?"good":"bulb")}</span><div><b>${t}</b><p>${d}</p></div></div>`}
+function pqLinks(){const n=pqName.trim(),q=encodeURIComponent;
+  return [["DOAJ",n?`https://www.google.com/search?q=${q(`"${n}" site:doaj.org`)}`:"https://doaj.org"],["Scimago",n?`https://www.google.com/search?q=${q(`"${n}" site:scimagojr.com`)}`:"https://www.scimagojr.com"],["Google Scholar",n?`https://scholar.google.com/scholar?q=${q(`"${n}"`)}`:"https://scholar.google.com"],["Think. Check. Submit.","https://thinkchecksubmit.org"]].map(([l,u])=>extBtn(u,`${l} ↗`)).join("")}
+function renderPC(){return `<div class="tool"><div class="fld"><label for="pj-name">Journal name</label><input id="pj-name" placeholder="e.g. International Journal of Advanced Engineering Research" value="${esc(pqName)}"></div>
+  <div class="pq">${PQ.map((q,i)=>`<div class="pqrow"><span>${q}</span><span class="yn" role="group" aria-label="${esc(q)}">${[["yes","Yes"],["no","No"],["unsure","Not sure"]].map(([v,l])=>`<button type="button" data-pq="${i}" data-v="${v}" aria-pressed="${pqAns[i]===v}">${l}</button>`).join("")}</span></div>`).join("")}</div>
+  <div id="pq-res">${pqResult()}</div>
+  <div><h3 class="smallcap">Look it up</h3><div class="rowbtns" id="pq-links">${pqLinks()}</div></div></div>`}
+
+/* papers */
+function shareBase(){const c=document.querySelector('link[rel="canonical"]');if(c&&c.href)return c.href.split("#")[0];try{if(window.top===window&&/^https?:$/.test(location.protocol))return location.href.split("#")[0]}catch(e){}return ""}
+const citeText=x=>citeStyle==="ieee"?x.cite:(CITES[x.id]||{})[citeStyle]||x.cite;
 function renderCase(x){
   return `<article class="case">
     <header class="case-head">
       <div class="badges"><span class="ptype">${x.type}</span><span class="note">${x.venue} · ${x.year}</span></div>
       <h3 class="ptitle">${x.title}</h3>
       <p class="pmeta">${x.authors}</p>
-      <div class="pbtns"><a class="btn primary" href="${x.pdf}" target="_blank" rel="noopener noreferrer">Read the free PDF ↗</a>${x.abs?`<a class="btn" href="${x.abs}" target="_blank" rel="noopener noreferrer">arXiv page ↗</a>`:""}<a class="btn" href="${x.doi}" target="_blank" rel="noopener noreferrer">Publisher page ↗</a></div>
+      <div class="pbtns">${extBtn(x.pdf,"Read the free PDF ↗","btn primary")}${x.abs?extBtn(x.abs,"arXiv page ↗"):""}${extBtn(x.doi,"Publisher page ↗")}${shareBase()?`<button class="btn" type="button" id="sharepaper">Copy link to this paper</button>`:""}</div>
     </header>
     <div class="cols"><div class="panel"><h3>Why this paper</h3><p>${x.why}</p></div><div class="panel"><h3>Why it matters in EEE</h3><p>${x.eee}</p></div></div>
     ${FIGS["p-"+x.id]?FIGS["p-"+x.id]():""}
-    <div><div class="bhead"><h2>Section by section</h2><p>One note at a time, in reading order. Find each part in the PDF as you go.</p></div><div id="reader">${renderReader(x)}</div></div>
-    <div class="tpl"><div class="bar2"><span>Cite this paper (IEEE style)</span><button class="btn" type="button" data-copy="cite-${x.id}">Copy citation</button></div><pre id="tpl-cite-${x.id}">${esc(x.cite)}</pre></div>
+    <div><div class="bhead"><h3>Section by section</h3><p>One note at a time, in reading order. Find each part in the PDF as you go.</p></div><div id="reader">${renderReader(x)}</div></div>
+    <div class="tpl"><div class="bar2"><span class="citebar">Cite it <span class="seg" role="group" aria-label="Citation style">${[["ieee","IEEE"],["apa","APA"],["bib","BibTeX"]].map(([k,l])=>`<button type="button" data-cite="${k}" aria-pressed="${citeStyle===k}">${l}</button>`).join("")}</span></span><button class="btn" type="button" data-copy="cite-${x.id}">Copy citation</button></div><pre id="tpl-cite-${x.id}">${esc(citeText(x))}</pre></div>
   </article>`;
 }
 function renderReader(x){
   const n=x.notes[curNote];
   return `<div class="reader"><ol class="rlist" aria-label="Sections">${x.notes.map((m,i)=>`<li><button type="button" data-note="${i}" aria-current="${i===curNote}"><i>${i+1}</i>${m.part}</button></li>`).join("")}</ol>
   <div class="rbody" aria-live="polite"><div><span class="count2">Note ${curNote+1} of ${x.notes.length}</span><h4>${n.part}</h4></div>
-    <div class="rsec"><h5>What they did</h5><p>${n.did}</p></div>
-    <div class="rsec"><h5>Why they did it</h5><p>${n.why}</p></div>
-    <div class="rsec ryou"><h5>Do this in yours</h5><p>${n.you}</p></div>
+    <div class="rsec"><p class="rl">What they did</p><p>${n.did}</p></div>
+    <div class="rsec"><p class="rl">Why they did it</p><p>${n.why}</p></div>
+    <div class="rsec ryou"><p class="rl">Do this in yours</p><p>${n.you}</p></div>
     <div class="rnav"><button class="btn" type="button" data-step="-1" ${curNote===0?"disabled":""}>← Previous</button><button class="btn primary" type="button" data-step="1" ${curNote===x.notes.length-1?"disabled":""}>Next note →</button></div>
   </div></div>`;
 }
 
+/* pages */
 function getParts(p){return PARTS[p.id]||[["all",p.title,p.blocks.map(b=>b.id)]]}
-function renderPage(p,partId){
-  const parts=getParts(p);let pi=parts.findIndex(x=>x[0]===partId);if(pi<0)pi=0;
-  const [_,ptitle,items]=parts[pi];
-  const i=ALL.findIndex(x=>x.id===p.id), prevPage=ALL[i-1], nextPage=ALL[i+1];
-  const href=(k)=>k===0?`#${p.id}`:`#${p.id}-${parts[k][0]}`;
+function renderPage(p,pi){
+  const parts=getParts(p);if(!(pi>=0&&pi<parts.length))pi=0;
+  const items=parts[pi][2];
+  const i=ALL.findIndex(x=>x.id===p.id),prevPage=ALL[i-1],nextPage=ALL[i+1];
+  const href=k=>k===0?`#${p.id}`:`#${p.id}-${parts[k][0]}`;
   const keys=KEYS[p.id]||[];
-  const content=items.map(it=>it.startsWith("fig:")?(FIGS[it.slice(4)]?FIGS[it.slice(4)]():""):renderBlock(p,p.blocks.find(b=>b.id===it))).join("");
+  const content=items.map(it=>{if(it.startsWith("fig:")){const f=FIGS[it.slice(4)];return f?`<div data-block="${p.id}:fig-${it.slice(4)}">${f()}</div>`:""}const b=p.blocks.find(x=>x.id===it);return b?renderBlock(p,b):""}).join("");
+  const calls=CALLOUTS[p.id+":"+parts[pi][0]]||[];
   const prev=pi>0?`<a href="${href(pi-1)}"><small>← Previous part</small>${parts[pi-1][1]}</a>`:prevPage?`<a href="#${prevPage.id}"><small>← Previous page</small>${prevPage.title}</a>`:"<span></span>";
   const next=pi<parts.length-1?`<a class="next" href="${href(pi+1)}"><small>Next part ${pi+2} of ${parts.length} →</small>${parts[pi+1][1]}</a>`:nextPage?`<a class="next" href="#${nextPage.id}"><small>Next page →</small>${nextPage.title}</a>`:"";
   return `<div class="pagehero"><header class="phead"><span class="tile lg" style="${cvar(p.id)}">${icon(p.id)}</span><span class="eyebrow">${p.kicker}</span><h1 tabindex="-1">${p.title}</h1></header>
@@ -1634,45 +2058,60 @@ function renderPage(p,partId){
   ${parts.length>1?`<nav class="parts" aria-label="Parts of this page">${parts.map((x,k)=>`<a href="${href(k)}" ${k===pi?'aria-current="step"':""}><span class="pn">${k+1}</span>${x[1]}</a>`).join("")}</nav>`:""}
   ${pi===0&&keys.length?`<div class="inshort"><h2>In short</h2><ul>${keys.map(k=>`<li>${icon("check")}<span>${k}</span></li>`).join("")}</ul></div>`:""}
   ${content}
-  ${(()=>{const c=CALLOUTS[p.id+":"+parts[pi][0]]||[];return c.length?`<div class="calls${c.length>1?" two":""}">${c.map(callout).join("")}</div>`:""})()}
+  ${calls.length?`<div class="calls${calls.length>1?" two":""}" data-block="${p.id}:tips">${calls.map(callout).join("")}</div>`:""}
   <nav class="pager">${prev}${next}</nav>`;
 }
 
 function allLinks(){
   const out=[];
   PAGES.forEach(p=>p.blocks.forEach(b=>{if(b.links)b.links.forEach(l=>out.push({...l,page:p}))}));
-  JOURNALS.forEach(g=>g.items.forEach(l=>out.push({...l,page:PAGES.find(p=>p.id==="journals"),field:g.f})));
-  PAPERS.forEach(x=>out.push({n:x.title,u:x.pdf,d:`${x.type} · ${x.venue} ${x.year}. Explained section by section.`,page:PAGES.find(p=>p.id==="papers"),field:"Learn from Real Papers"}));
+  JOURNALS.forEach(g=>g.items.forEach(l=>out.push({...l,page:pageOf("journals"),field:g.f})));
+  PAPERS.forEach(x=>out.push({n:x.title,u:x.pdf,d:`${x.type} · ${x.venue} ${x.year}. Explained section by section.`,page:pageOf("papers"),field:"Learn from Real Papers"}));
   return out;
 }
 const LINKS=allLinks();
 function countLinks(p){return (p.id==="journals"?JOURNALS.reduce((a,g)=>a+g.items.length,0):0)+(p.id==="papers"?PAPERS.length:0)+p.blocks.reduce((a,b)=>a+(b.links?b.links.length:0),0)}
 
-function resumeBox(){const l=store.get("rc-last");if(!l||!l.h||!routeIds.has(String(l.h).split("-")[0]))return "";
+/* ---------- home ---------- */
+function resumeBox(){const l=store.get("rc-last");if(!l||typeof l.h!=="string"||!routeIds.has(l.h.split("-")[0]))return "";
   return `<a class="resume" href="#${esc(l.h)}"><span class="cico">${icon("play")}</span><span><small>Continue where you left off</small><b>${esc(l.t)}${l.s?" · "+esc(l.s):""}</b></span><span class="arrow">→</span></a>`}
+function savedSection(){const items=[...saved].map(u=>LINKS.find(l=>l.u===u)).filter(Boolean);
+  if(!items.length)return `<div id="saved-sec" hidden></div>`;
+  return `<section class="block" id="saved-sec"><div class="bhead"><h2>Your saved links</h2><p>${items.length} saved. Tap a star to add or remove a link.</p></div><div class="links">${items.map(linkCard).join("")}</div></section>`}
+function overallBox(){const T=totals(),pct=T.total?Math.round(T.done/T.total*100):0;
+  return `<div class="overall" id="overall"><b>${T.done} of ${T.total}</b><span class="track" role="progressbar" aria-label="Milestones done" aria-valuemin="0" aria-valuemax="${T.total}" aria-valuenow="${T.done}"><i style="width:${pct}%"></i></span><span>milestones done across all checklists</span></div>`}
 function renderHome(){
   const total=new Set(LINKS.map(l=>l.u)).size, nfig=Object.keys(FIGS).length, stages=PAGES.filter(p=>!p.ref);
-  const eee=["https://ieeexplore.ieee.org","https://arxiv.org/archive/eess","https://ieeeaccess.ieee.org","https://template-selector.ieee.org","https://www.overleaf.com","https://www.zotero.org"].map(u=>LINKS.find(l=>l.u===u)).filter(Boolean);
+  const eee=["https://ieeexplore.ieee.org","https://arxiv.org/archive/eess","https://www.techrxiv.org","https://ieeeaccess.ieee.org","https://template-selector.ieee.org","https://www.overleaf.com"].map(u=>LINKS.find(l=>l.u===u)).filter(Boolean);
   return `<section class="hero"><div class="hero-in">
     <span class="eyebrow">Free guide for student researchers</span>
     <h1 tabindex="-1">Research Trail</h1>
     <p class="hero-sub">A step-by-step guide to doing research and getting it published, from choosing a topic to answering reviewers.</p>
     <p class="lede">It brings together trusted guides, rules, journals and tools from across the web, explains each step in plain language, and shows how real papers do it. Examples lean towards electrical and electronic engineering.</p>
     <div class="cta-row"><a class="btn primary lg" href="#start">Start with Stage 1 →</a><a class="btn lg" href="#papers-six">See real papers explained</a></div>
-    <div class="search">${icon("search")}<input id="q" type="search" aria-label="Search all resources" placeholder="Search: IEEE, ethics, LaTeX, Lancet…" autocomplete="off"></div>
-    <span class="hint">Tip: press <kbd>/</kbd> to search from any page</span>
+    <div class="search">${icon("search")}<input id="q" type="search" aria-label="Search the guide and all resources" placeholder="Search: IMRaD, cover letter, LTspice, ethics…" autocomplete="off"></div>
+    <span class="hint">Tip: press <kbd>/</kbd> or <kbd class="kbdk">${MAC?"⌘K":"Ctrl K"}</kbd> to search from any page</span>
   </div></section>
-  ${resumeBox()}<section class="block" id="results-wrap" hidden><div class="bhead"><h2 id="rcount">Results</h2></div><div class="links" id="results"></div></section>
+  ${resumeBox()}<section class="block" id="results-wrap" hidden><div class="bhead"><h2 id="rcount">Results</h2></div><div class="slist sresults" id="results"></div></section>
   <div id="home-main">
     <section class="block"><div class="intro3">
-      <div><h3>Who it’s for</h3><p>Undergraduates working on a thesis or final-year project, new graduate students, and anyone writing a first paper.</p></div>
-      <div><h3>What’s inside</h3><p>${stages.length} stages in order, ${nfig} diagrams, ${PAPERS.length} real papers explained section by section, ready-to-use templates and ${total} hand-picked links.</p></div>
-      <div><h3>How to use it</h3><p>Follow the stages in order or jump to the one you need. Each page is split into short parts and ends with a checklist that remembers your progress.</p></div>
+      <div><h2>Who it’s for</h2><p>Undergraduates working on a thesis or final-year project, new graduate students, and anyone writing a first paper.</p></div>
+      <div><h2>What’s inside</h2><p>${stages.length} stages in order, ${nfig} diagrams, ${PAPERS.length} real papers explained section by section, interactive tools, templates and ${total} hand-picked links.</p></div>
+      <div><h2>How to use it</h2><p>Follow the stages in order or jump to what you need. Tick the checklists, and tap ☆ on any link to save it. Everything is kept in this browser.</p></div>
     </div></section>
+    <section class="block fieldsec"><div class="bhead"><h2>Your field</h2><p>Choose your field to open the right journal list first and fold away sections that rarely apply to you. You can always open them again.</p></div>
+      <div class="fieldpick" role="group" aria-label="Your field">${FIELDS.map(([k,l])=>`<button type="button" data-field="${k}" aria-pressed="${field===k}">${l}</button>`).join("")}</div></section>
+    ${savedSection()}
     <section class="block"><div class="bhead"><h2>Where are you right now?</h2><p>Jump straight to the help you need.</p></div>
       <div class="where">${WHERE.map(([id,t,s])=>`<a href="#${id}" style="${cvar(id)}"><span class="tile">${icon(id)}</span><span>${t}<small>${s}</small></span></a>`).join("")}</div></section>
     <section class="block"><div class="bhead"><h2>The research path</h2><p>${stages.length} stages, in the order most projects follow them.</p></div>
-      <ol class="path">${stages.map((p,i)=>{const pr=progress(p),done=!!pr&&pr.done===pr.total;return `<li><a href="#${p.id}" class="${done?"done":""}" style="${cvar(p.id)}"><span class="pnum" aria-hidden="true">${done?"✓":i+1}</span><span class="pt"><b>${p.title}</b><span>${p.summary}</span></span><span class="pm"><span>${getParts(p).length} parts</span>${pr?`<span>${pr.done}/${pr.total} done</span>`:""}</span></a></li>`}).join("")}</ol></section>
+      ${overallBox()}
+      <ol class="path">${stages.map((p,i)=>{const pr=progress(p),done=!!pr&&pr.done===pr.total;return `<li><a href="#${p.id}" class="${done?"done":""}" style="${cvar(p.id)}"><span class="pnum" aria-hidden="true">${done?"✓":i+1}</span><span class="pt"><b>${p.title}</b><span>${p.summary}</span></span><span class="pm"><span>${getParts(p).length} parts</span>${pr?`<span>${pr.done}/${pr.total} done</span>`:""}</span></a></li>`}).join("")}</ol>
+      <details class="manage" id="manage"><summary>Back up, move or reset your progress</summary><div class="manage-in">
+        <p>Your ticks, saved links and filled-in templates live only in this browser. Copy a backup code to keep them safe, or to move them to another device or browser.</p>
+        <div class="rowbtns"><button class="btn" type="button" id="bk-copy">Copy backup code</button><button class="btn" type="button" id="bk-show">Restore from a code</button><span id="ra-wrap"><button class="btn danger" type="button" id="resetall">Reset all checklists</button></span></div>
+        <div id="bk-box" hidden><label class="eyebrow" for="bk-code">Paste your backup code</label><textarea id="bk-code" spellcheck="false" placeholder="RT1:…"></textarea><div class="rowbtns"><button class="btn primary" type="button" id="bk-restore">Restore</button><span id="bk-msg" class="note" role="status"></span></div></div>
+      </div></details></section>
     <section class="block"><div class="bhead"><h2>Quick picks for EEE students</h2><p>The sites you will open most often while writing an electrical or electronic engineering paper.</p></div>
       <div class="links">${eee.map(linkCard).join("")}</div></section>
     <section class="block"><div class="bhead"><h2>Reference</h2></div>
@@ -1681,95 +2120,247 @@ function renderHome(){
 }
 
 /* ---------- nav ---------- */
+const progLabel=pr=>pr.done===pr.total?"✓":pr.done+"/"+pr.total;
 function renderNav(cur){
-  const item=p=>{const pr=progress(p);return `<li><a href="#${p.id}" style="${cvar(p.id)}" ${p.id===cur?'aria-current="page"':""}><span class="tile">${icon(p.id)}</span><span>${p.id==="home"?"Overview":(NAVNAME[p.id]||p.title)}<span class="sub">${p.id==="home"?"Start here":p.ref?"Reference":"Stage "+p.num}</span></span>${pr?`<span class="prog${pr.done===pr.total?" done":""}">${pr.done===pr.total?"✓":pr.done+"/"+pr.total}</span>`:"<span></span>"}</a></li>`};
+  const item=p=>{const pr=progress(p);return `<li><a href="#${p.id}" style="${cvar(p.id)}" ${p.id===cur?'aria-current="page"':""}><span class="tile">${icon(p.id)}</span><span>${p.id==="home"?"Overview":(NAVNAME[p.id]||p.title)}<span class="sub">${p.id==="home"?"Start here":p.ref?"Reference":"Stage "+p.num}</span></span>${pr?`<span class="prog${pr.done===pr.total?" done":""}" data-pid="${p.id}">${progLabel(pr)}</span>`:"<span></span>"}</a></li>`};
   document.getElementById("nav").innerHTML=ALL.filter(p=>!p.ref).map(item).join("");
   document.getElementById("nav2").innerHTML=ALL.filter(p=>p.ref).map(item).join("");
-  document.getElementById("chips").innerHTML=ALL.map(p=>`<a href="#${p.id}" style="${cvar(p.id)}" ${p.id===cur?'aria-current="page"':""}>${icon(p.id)}${p.short}</a>`).join("");
-  const c=document.querySelector('#chips [aria-current]');if(c)c.scrollIntoView({block:"nearest",inline:"center"});
+  const chips=document.getElementById("chips");
+  chips.innerHTML=ALL.map(p=>`<a href="#${p.id}" style="${cvar(p.id)}" ${p.id===cur?'aria-current="page"':""}>${icon(p.id)}${p.short}</a>`).join("");
+  const c=chips.querySelector("[aria-current]");
+  if(c&&chips.scrollWidth>chips.clientWidth){const cr=c.getBoundingClientRect(),kr=chips.getBoundingClientRect();chips.scrollLeft+=cr.left-kr.left-(kr.width-cr.width)/2}
 }
+function updateNavProgress(){document.querySelectorAll(".prog[data-pid]").forEach(s=>{const pr=progress(pageOf(s.dataset.pid));if(!pr)return;s.textContent=progLabel(pr);s.classList.toggle("done",pr.done===pr.total)})}
 
 /* ---------- router ---------- */
-let firstRoute=true;
-function route(){
-  const h=location.hash.slice(1),[pid,...rest]=h.split("-");
-  const id=routeIds.has(pid)?pid:"home", part=rest.join("-");
-  const view=document.getElementById("view");
+let cur={id:null,pi:-1},firstRoute=true;
+function parseHash(){
+  let h=location.hash.slice(1);try{h=decodeURIComponent(h)}catch(e){}
+  const [pid,partId="",...sub]=h.split("-");
+  const id=routeIds.has(pid)?pid:"home";if(id==="home")return{id,pi:0,partId:"",sub:""};
+  const parts=getParts(pageOf(id));return{id,pi:Math.max(0,parts.findIndex(x=>x[0]===partId)),partId,sub:sub.join("-")}
+}
+function saveLast(r){if(r.id==="home")return;const pg=pageOf(r.id),parts=getParts(pg);store.set("rc-last",{h:location.hash.slice(1)||r.id,t:pg.title,s:parts.length>1?parts[r.pi][1]:""})}
+function preSub(r){if(r.id!=="papers"||getParts(pageOf("papers"))[r.pi][0]!=="six"||!r.sub)return false;
+  const [pid,n]=r.sub.split("-"),x=PAPERS.find(q=>q.id===pid);if(!x)return false;
+  const note=Math.max(0,Math.min(x.notes.length-1,(parseInt(n,10)||1)-1)),changed=pid!==curPaper||note!==curNote;
+  curPaper=pid;curNote=note;store.set("rc-paper",curPaper);return changed}
+function scrollToEl(el){if(el)el.scrollIntoView({block:"start"})}
+function flash(el){el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800)}
+function applySub(r,fresh){
+  const sub=r.sub;if(!sub||r.id==="home")return;
+  const partId=getParts(pageOf(r.id))[r.pi][0];
+  if(r.id==="papers"&&partId==="six"&&PAPERS.some(q=>q.id===sub.split("-")[0])){const changed=preSub(r);if(changed&&!fresh)syncPaperDOM(false);if(fresh||changed)scrollToEl(document.querySelector(".ptabs"));return}
+  if(r.id==="journals"&&partId==="fields"&&fieldFromSlug(sub)){selectJField(fieldFromSlug(sub));if(fresh)scrollToEl(document.querySelector(".filters"));return}
+  if(r.id==="glossary"){const d=document.querySelector(`#gl > div[data-slug="${CSS.escape(sub)}"]`);if(d){const gq=document.getElementById("gq");gq.value=d.querySelector("dt").textContent;filterGloss(gq.value);return}}
+  const el=document.querySelector(`[data-block="${CSS.escape(r.id+":"+sub)}"]`);if(el){scrollToEl(el);flash(el)}
+}
+function route(opts={}){
+  closeSearch(true);
+  const r=parseHash(),view=document.getElementById("view");
+  if(!opts.force&&r.id!=="home"&&r.id===cur.id&&r.pi===cur.pi){curSub=r.sub;applySub(r,false);saveLast(r);return}
+  const keepY=opts.keepScroll?window.scrollY:0;
+  cur={id:r.id,pi:r.pi};curSub=r.sub;preSub(r);
   FID=0;
-  view.style.setProperty("--c",`var(--c-${id})`);
-  view.innerHTML=id==="home"?renderHome():renderPage(PAGES.find(p=>p.id===id),part);
-  if(id!=="home"){const pg=PAGES.find(p=>p.id===id),pts=getParts(pg),pt=pts.find(x=>x[0]===part)||pts[0];store.set("rc-last",{h:pt===pts[0]?id:id+"-"+pt[0],t:pg.title,s:pts.length>1?pt[1]:""})}
-  renderNav(id);
-  document.title=id==="home"?"Research Trail":ALL.find(p=>p.id===id).title+" · Research Trail";
-  root.style.scrollBehavior="auto";window.scrollTo(0,0);root.style.scrollBehavior="";
-  bind(id);
-  if(!firstRoute){const h1=view.querySelector("h1");if(h1)h1.focus({preventScroll:true})}
+  view.style.setProperty("--c",`var(--c-${r.id})`);
+  view.innerHTML=r.id==="home"?renderHome():renderPage(pageOf(r.id),r.pi);
+  saveLast(r);renderNav(r.id);
+  document.title=r.id==="home"?"Research Trail":pageOf(r.id).title+" · Research Trail";
+  root.style.scrollBehavior="auto";window.scrollTo(0,keepY);root.style.scrollBehavior="";
+  if(r.sub)applySub(r,true);
+  if(!firstRoute&&!opts.keepScroll){const h1=view.querySelector("h1");if(h1)h1.focus({preventScroll:true})}
   firstRoute=false;
 }
+function setHash(h){if(location.hash!=="#"+h)location.replace("#"+h)}
 
-function bindCopy(scope){
-  scope.querySelectorAll("[data-copy]").forEach(btn=>btn.addEventListener("click",()=>{
-    const pre=document.getElementById("tpl-"+btn.dataset.copy),txt=pre.textContent;
-    const fallback=()=>{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Text selected. Press Ctrl/⌘+C to copy")};
-    try{navigator.clipboard.writeText(txt).then(()=>toast("Copied to clipboard"),fallback)}catch(e){fallback()}
-  }));
+/* ---------- actions ---------- */
+function fallbackCopy(txt){const t=document.createElement("textarea");t.value=txt;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();return ok}
+function copyText(txt,btn,msg){
+  const done=()=>{toast(msg||"Copied to clipboard");if(btn){if(!btn.dataset.label)btn.dataset.label=btn.textContent;btn.textContent="Copied ✓";clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.textContent=btn.dataset.label},1500)}};
+  const fail=()=>{if(fallbackCopy(txt))done();else toast("Copy was blocked. Select the text and copy it by hand.")};
+  try{navigator.clipboard.writeText(txt).then(done,fail)}catch(e){fail()}
 }
-function bindReader(){
-  const x=PAPERS.find(p=>p.id===curPaper),r=document.getElementById("reader");if(!r)return;
-  const go=i=>{curNote=Math.max(0,Math.min(x.notes.length-1,i));r.innerHTML=renderReader(x);bindReader();const a=r.querySelector('.rlist [aria-current="true"]');if(a)a.scrollIntoView({block:"nearest",inline:"nearest"});if(r.getBoundingClientRect().top<0)r.scrollIntoView()};
-  r.querySelectorAll("[data-note]").forEach(b=>b.addEventListener("click",()=>go(+b.dataset.note)));
-  r.querySelectorAll("[data-step]").forEach(b=>b.addEventListener("click",()=>go(curNote+ +b.dataset.step)));
+function downloadText(name,txt,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:type||"text/plain"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800)}
+function toggleSave(u){if(saved.has(u))saved.delete(u);else saved.add(u);store.set("rc-saved",[...saved]);
+  document.querySelectorAll(`.star[data-save="${CSS.escape(u)}"]`).forEach(b=>b.setAttribute("aria-pressed",saved.has(u)));
+  toast(saved.has(u)?"Saved. Find it on the home page.":"Removed from your saved links");
+  const s=document.getElementById("saved-sec");if(s)s.outerHTML=savedSection()}
+function syncPaperDOM(focus){
+  document.querySelectorAll('.ptabs [role="tab"]').forEach(t=>{const on=t.dataset.paper===curPaper;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
+  const c=document.getElementById("case");if(!c)return;c.setAttribute("aria-labelledby","tab-"+curPaper);c.innerHTML=renderCase(PAPERS.find(x=>x.id===curPaper));
+  const pt=document.querySelector(".ptabs");if(pt&&pt.getBoundingClientRect().top<0)pt.scrollIntoView({block:"start"})}
+function pickPaper(id,focus){if(!PAPERS.some(x=>x.id===id))return;curPaper=id;curNote=0;store.set("rc-paper",id);syncPaperDOM(focus);setHash("papers-six-"+id)}
+function goNote(i,focusSel){const x=PAPERS.find(p=>p.id===curPaper),r=document.getElementById("reader");if(!x||!r)return;
+  curNote=Math.max(0,Math.min(x.notes.length-1,i));r.innerHTML=renderReader(x);
+  const l=r.querySelector(".rlist"),a=r.querySelector('.rlist [aria-current="true"]');if(l&&a&&l.scrollWidth>l.clientWidth){const ar=a.getBoundingClientRect(),lr=l.getBoundingClientRect();l.scrollLeft+=ar.left-lr.left-(lr.width-ar.width)/2}
+  if(r.getBoundingClientRect().top<0)r.scrollIntoView({block:"start"});
+  let f=focusSel&&r.querySelector(focusSel);if(f&&f.disabled)f=r.querySelector('[data-step]:not([disabled])');if(f)f.focus({preventScroll:true});
+  setHash(`papers-six-${curPaper}-${curNote+1}`)}
+function setCite(k){citeStyle=k;store.set("rc-cite",k);document.querySelectorAll("[data-cite]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cite===k));const pre=document.getElementById("tpl-cite-"+curPaper);if(pre)pre.textContent=citeText(PAPERS.find(x=>x.id===curPaper))}
+function selectJField(f){document.querySelectorAll(".filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));document.querySelectorAll(".jg").forEach(g=>g.hidden=!(f==="all"||g.dataset.f===f));const s=document.getElementById("jsub");if(s)s.innerHTML=jsub(f,JOURNALS.reduce((a,g)=>a+g.items.length,0))}
+function pickJField(f){selectJField(f);curSub=f==="all"?"all":slug(f);setHash("journals-fields-"+curSub)}
+function filterGloss(v){const t=norm(v.trim());let n=0;document.querySelectorAll("#gl > div").forEach(d=>{const hit=!t||d.dataset.k.includes(t);d.hidden=!hit;if(hit)n++});
+  const em=document.getElementById("gl-empty");if(em){em.hidden=n>0;em.innerHTML=n?"":`<p>No glossary terms match “${esc(v.trim())}”.</p><button class="btn sm" type="button" data-opensearch="${esc(v.trim())}">Search the whole guide instead</button>`}}
+function tickChange(cb){
+  ticks[cb.dataset.k]=cb.checked;store.set("rc-ticks",ticks);
+  const pr=progress(pageOf(cb.dataset.k.split(":")[0]));
+  const pc=document.getElementById("pc"),pbi=document.getElementById("pbi");
+  if(pc)pc.textContent=`${pr.done} of ${pr.total} done`;if(pbi)pbi.style.width=(pr.done/pr.total*100)+"%";
+  if(cb.checked&&pr.done===pr.total)toast("Stage complete. Well done!");
+  updateNavProgress()}
+function resetStage(){const id=cur.id;Object.keys(ticks).forEach(k=>{if(k.startsWith(id+":"))delete ticks[k]});store.set("rc-ticks",ticks);
+  document.querySelectorAll(".check input").forEach(c=>c.checked=false);const pr=progress(pageOf(id));
+  document.getElementById("pc").textContent=`0 of ${pr.total} done`;document.getElementById("pbi").style.width="0%";
+  document.getElementById("resetwrap").innerHTML=resetBtn();updateNavProgress();toast("Checklist reset")}
+function backupCode(){return "RT1:"+b64e(JSON.stringify({v:1,ticks,saved:[...saved],tpl:tplVals,qb}))}
+function restoreCode(code){
+  const msg=document.getElementById("bk-msg");
+  try{const c=String(code).replace(/\s+/g,"");if(!c.startsWith("RT1:"))throw 0;const d=JSON.parse(b64d(c.slice(4)));if(!d||d.v!==1)throw 0;
+    ticks=objOr(d.ticks);saved=new Set((Array.isArray(d.saved)?d.saved:[]).filter(u=>typeof u==="string"));tplVals=objOr(d.tpl);qb=objOr(d.qb);
+    store.set("rc-ticks",ticks);store.set("rc-saved",[...saved]);store.set("rc-tpl",tplVals);store.set("rc-qb",qb);
+    route({force:true,keepScroll:true});toast("Progress restored")}
+  catch(e){if(msg)msg.textContent="That code doesn’t look right. Copy the whole code, starting with RT1:, and try again."}
 }
-function bindCase(){
-  const c=document.getElementById("case");if(!c)return;bindCopy(c);bindReader();
-}
+function unfold(key){unfolded.add(key);const [pid,bid]=key.split(":"),p=pageOf(pid),b=p&&p.blocks.find(x=>x.id===bid),el=document.querySelector(`[data-block="${CSS.escape(key)}"]`);if(b&&el)el.outerHTML=renderBlock(p,b)}
+function answerPQ(i,v){if(pqAns[i]===v)delete pqAns[i];else pqAns[i]=v;
+  document.querySelectorAll(`[data-pq="${i}"]`).forEach(b=>b.setAttribute("aria-pressed",pqAns[i]===b.dataset.v));
+  document.getElementById("pq-res").innerHTML=pqResult()}
 
-function bind(id){
-  const q=document.getElementById("q");
-  if(q)q.addEventListener("input",()=>search(q.value));
-  const gq=document.getElementById("gq");
-  if(gq)gq.addEventListener("input",()=>{const t=gq.value.trim().toLowerCase();document.querySelectorAll("#gl > div").forEach(d=>d.hidden=t&&!d.dataset.k.includes(t))});
-  document.querySelectorAll(".check input").forEach(cb=>cb.addEventListener("change",()=>{
-    ticks[cb.dataset.k]=cb.checked;store.set("rc-ticks",ticks);
-    const p=PAGES.find(x=>x.id===id),pr=progress(p);
-    document.getElementById("pc").textContent=`${pr.done} of ${pr.total} done`;
-    document.getElementById("pbi").style.width=(pr.done/pr.total*100)+"%";
-    if(pr.done===pr.total)toast("Stage complete. Well done!");
-    renderNav(id);
-  }));
-  bindCopy(document.getElementById("view"));
-  const tabs=document.querySelectorAll(".ptabs [data-paper]");
-  const pick=(btn,focus)=>{curPaper=btn.dataset.paper;curNote=0;store.set("rc-paper",curPaper);tabs.forEach(t=>t.setAttribute("aria-selected",t===btn));
-    const c=document.getElementById("case");c.innerHTML=renderCase(PAPERS.find(x=>x.id===curPaper));bindCase();if(focus)btn.focus();
-    const pt=document.querySelector(".ptabs");if(pt.getBoundingClientRect().top<0)pt.scrollIntoView()};
-  tabs.forEach((btn,i)=>{btn.addEventListener("click",()=>pick(btn));
-    btn.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();pick(tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length],true)}})});
-  if(tabs.length)bindReader();
-  const fb=document.querySelectorAll(".filters button");
-  fb.forEach(b=>b.addEventListener("click",()=>{fb.forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".jg").forEach(g=>g.hidden=!(b.dataset.f==="all"||g.dataset.f===b.dataset.f))}));
+/* ---------- search (whole guide + links) ---------- */
+let IDX=null;
+function buildIndex(){
+  const guide=[];
+  const add=(e)=>{e.tn=norm(e.t);e.k=norm(e.t+" "+(e.c||"")+" "+(e.x||""));guide.push(e)};
+  PAGES.forEach(p=>{const parts=getParts(p);
+    add({t:p.title,c:p.ref?"Reference":"Stage "+p.num,x:strip(p.lede)+" "+p.summary+" "+(KEYS[p.id]||[]).join(" "),h:"#"+p.id,pid:p.id,w:4});
+    parts.forEach((pt,k)=>{const ph=k===0?"#"+p.id:`#${p.id}-${pt[0]}`,bh=s=>`#${p.id}-${pt[0]}-${s}`,ctx=p.title+(parts.length>1?" › "+pt[1]:"");
+      if(parts.length>1)add({t:pt[1],c:p.title,x:"",h:ph,pid:p.id,w:2});
+      pt[2].forEach(it=>{
+        if(it.startsWith("fig:")){const f=FIGS[it.slice(4)];if(!f)return;const html=f(),t=(html.match(/figtitle">([^<]*)</)||[])[1],cap=strip((html.match(/<figcaption>([\s\S]*?)<\/figcaption>/)||[])[1]);if(t)add({t:strip(t),c:ctx+" · Diagram",x:cap,h:bh("fig-"+it.slice(4)),pid:p.id});return}
+        const b=p.blocks.find(x=>x.id===it);if(!b)return;const h=bh(b.id);
+        if(b.title&&b.type!=="gloss")add({t:b.title,c:ctx,x:strip(b.intro||""),h,pid:p.id,w:1});
+        if(b.type==="steps")b.items.forEach(([t,d])=>add({t:strip(t),c:ctx+" · "+b.title,x:strip(d),h,pid:p.id}));
+        if(b.type==="table")b.rows.forEach(r=>add({t:strip(r[0]),c:ctx+" · "+(b.title||""),x:strip(r.slice(1).join(" · ")),h,pid:p.id}));
+        if(b.type==="cols")b.panels.forEach(x=>add({t:strip(x.h),c:ctx+" · "+(b.title||""),x:strip(x.items.join(" · ")),h,pid:p.id}));
+        if(b.type==="pairs")b.rows.forEach(([k,w,g])=>add({t:k,c:ctx+" · "+b.title,x:strip(g),h,pid:p.id}));
+        if(b.type==="verdicts")b.rows.forEach(([u,v,n])=>add({t:strip(u),c:ctx+" · "+b.title,x:strip(n),h,pid:p.id}));
+        if(b.type==="template")add({t:b.title,c:ctx+" · Template",x:strip(b.text),h,pid:p.id,w:3});
+        if(b.type==="check")add({t:b.title,c:ctx,x:b.items.join(" · "),h,pid:p.id});
+        if(b.type==="gloss")b.items.forEach(([t,d])=>add({t,c:"Glossary",x:strip(d),h:"#glossary-all-"+slug(t),pid:"glossary",w:3}));
+      });
+      (CALLOUTS[p.id+":"+pt[0]]||[]).forEach(([ty,t,x])=>add({t,c:ctx+" · "+CALLLABEL[ty][0],x:strip(x),h:bh("tips"),pid:p.id}));
+    });
+  });
+  PAPERS.forEach(x=>{add({t:x.title,c:"Learn from Papers › "+x.short,x:x.why+" "+x.eee+" "+x.authors,h:"#papers-six-"+x.id,pid:"papers",w:3});
+    x.notes.forEach((n,i)=>add({t:n.part,c:`Learn from Papers › ${x.short} · note ${i+1}`,x:strip(n.did+" "+n.why+" "+n.you),h:`#papers-six-${x.id}-${i+1}`,pid:"papers"}))});
+  JOURNALS.forEach(g=>add({t:"Journals: "+g.f,c:"Famous Journals",x:g.items.map(i=>i.n).join(", "),h:"#journals-fields-"+slug(g.f),pid:"journals",w:2}));
+  const links=LINKS.map(l=>({...l,pid:l.page.id,tn:norm(l.n),k:norm(l.n+" "+l.d+" "+(l.field||"")+" "+l.page.title)}));
+  return {guide,links};
 }
+function score(e,terms){let s=0;for(const w of terms){if(!e.k.includes(w))return 0;if(e.tn===w)s+=40;else if(e.tn.startsWith(w))s+=16;else if(e.tn.includes(w))s+=10;else s+=2}
+  if(terms.length>1&&e.tn.includes(terms.join(" ")))s+=12;return s+(e.w||0)}
+function runSearch(q){if(!IDX)IDX=buildIndex();const terms=norm(q).split(/\s+/).filter(Boolean);
+  const rank=list=>list.map(e=>[score(e,terms),e]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+  const seenG=new Set(),guide=rank(IDX.guide).filter(e=>{const k=e.t+"|"+e.h;if(seenG.has(k))return false;seenG.add(k);return true}).slice(0,25);
+  const seenL=new Set(),links=rank(IDX.links).filter(e=>{if(seenL.has(e.u))return false;seenL.add(e.u);return true}).slice(0,25);
+  return {guide,links,terms,total:guide.length+links.length}}
+function hl(s,terms){const ws=terms.filter(w=>w.length>1).map(escRe).sort((a,b)=>b.length-a.length);if(!ws.length)return esc(s);const re=new RegExp("("+ws.join("|")+")","gi");return String(s).split(re).map((seg,i)=>i%2?`<mark>${esc(seg)}</mark>`:esc(seg)).join("")}
+function snippet(text,terms){if(!text)return "";const low=norm(text);let i=-1;for(const w of terms){i=low.indexOf(w);if(i>=0)break}
+  const start=Math.max(0,i<0?0:i-60);let s=text.slice(start,start+160);if(start>0)s="…"+s;if(start+160<text.length)s+="…";return hl(s,terms)}
+function resultsHTML(R){let n=0;const item=e=>{const id="sr-"+(n++);
+  return e.u?`<a class="sr" role="option" id="${id}" href="${esc(e.u)}" target="_blank" rel="noopener noreferrer"><span class="tile" style="${cvar(e.pid)}">${icon(e.pid)}</span><span><b>${hl(e.n,R.terms)}</b><span class="ctx">${esc(e.field||e.page.title)} · ${esc(host(e.u))}</span><span class="snip">${hl(e.d,R.terms)}</span></span><span class="go" aria-hidden="true">↗</span>${NEWTAB}</a>`
+   :`<a class="sr" role="option" id="${id}" href="${esc(e.h)}"><span class="tile" style="${cvar(e.pid)}">${icon(e.pid)}</span><span><b>${hl(e.t,R.terms)}</b><span class="ctx">${esc(e.c)}</span>${e.x?`<span class="snip">${snippet(e.x,R.terms)}</span>`:""}</span><span class="go" aria-hidden="true">→</span></a>`};
+  return `${R.guide.length?`<div class="sgroup">In this guide · ${R.guide.length}</div>${R.guide.map(item).join("")}`:""}${R.links.length?`<div class="sgroup">Websites · ${R.links.length}</div>${R.links.map(item).join("")}`:""}`}
+function homeSearch(v){const wrap=document.getElementById("results-wrap"),main=document.getElementById("home-main"),t=v.trim();if(!wrap)return;
+  if(!t){wrap.hidden=true;main.hidden=false;return}
+  const R=runSearch(t);wrap.hidden=false;main.hidden=true;
+  document.getElementById("rcount").textContent=R.total?`${R.total} result${R.total>1?"s":""} for “${t}”`:`No results for “${t}”`;
+  document.getElementById("results").innerHTML=R.total?resultsHTML(R):`<p class="sempty">Try a broader word, such as “journal”, “data” or “ethics”.</p>`}
+let lastFocus=null,sel=-1;
+const SUGG=["IMRaD","cover letter","p-value","LTspice","ethics approval","predatory","BibTeX","IEEE template"];
+function openSearch(q){const d=document.getElementById("sdlg"),i=document.getElementById("sq");if(d.hidden){lastFocus=document.activeElement;d.hidden=false;root.classList.add("noscroll")}i.value=q||"";runModalSearch(i.value);setTimeout(()=>{i.focus();i.select()},0)}
+function closeSearch(silent){const d=document.getElementById("sdlg");if(!d||d.hidden)return;d.hidden=true;root.classList.remove("noscroll");if(!silent&&lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true})}
+function runModalSearch(v){const body=document.getElementById("sres"),t=v.trim();sel=-1;document.getElementById("sq").removeAttribute("aria-activedescendant");
+  if(!t){body.innerHTML=`<div class="sempty"><b>Search the whole guide</b><p>Pages, diagrams, templates, glossary terms, paper notes and every link.</p><div class="chipsq">${SUGG.map(s=>`<button type="button" class="chipq" data-q="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>`;return}
+  const R=runSearch(t);body.innerHTML=R.total?resultsHTML(R):`<p class="sempty">No results for “${esc(t)}”. Try a shorter or more general word.</p>`}
+function moveSel(d){const items=[...document.querySelectorAll("#sres .sr")];if(!items.length)return;sel=(sel+d+items.length)%items.length;items.forEach((a,i)=>a.setAttribute("aria-selected",i===sel));items[sel].scrollIntoView({block:"nearest"});document.getElementById("sq").setAttribute("aria-activedescendant",items[sel].id)}
 
-function search(term){
-  const wrap=document.getElementById("results-wrap"),res=document.getElementById("results"),cnt=document.getElementById("rcount"),where=document.getElementById("home-main");
-  const t=term.trim().toLowerCase();
-  if(!t){wrap.hidden=true;where.hidden=false;return}
-  const seen=new Set();
-  const hits=LINKS.filter(l=>{const k=(l.n+" "+l.d+" "+(l.field||"")+" "+l.page.title).toLowerCase();if(!k.includes(t)||seen.has(l.u))return false;seen.add(l.u);return true}).slice(0,60);
-  wrap.hidden=false;where.hidden=true;
-  cnt.textContent=hits.length?`${hits.length} result${hits.length>1?"s":""} for “${term.trim()}”`:`No results for “${term.trim()}”`;
-  res.innerHTML=hits.length?hits.map(l=>`<div style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="results-tag">${esc(l.field||l.page.title)}</span>${linkCard(l)}</div>`).join(""):`<p class="empty">Try a broader word, such as “journal”, “data” or “ethics”.</p>`;
-}
+/* ---------- events (delegated, so they survive re-renders) ---------- */
+document.addEventListener("click",e=>{
+  const a=e.target.closest(".sr");if(a&&a.closest("#sdlg")){closeSearch(true);return}
+  const t=e.target.closest("button,[data-close]");if(!t)return;
+  if(t.hasAttribute("data-close"))return closeSearch();
+  if(t.classList.contains("star"))return toggleSave(t.dataset.save);
+  if(t.dataset.copy){const pre=document.getElementById("tpl-"+t.dataset.copy);if(pre)copyText(pre.textContent,t);return}
+  if(t.dataset.tex)return copyText(texSkeleton(),t,"LaTeX copied. Paste it into Overleaf.");
+  if(t.dataset.dltex)return downloadText("research-trail-ieee.tex",texSkeleton(),"application/x-tex");
+  if(t.dataset.dl){const pre=document.getElementById("tpl-"+t.dataset.dl);if(pre)downloadText(`research-trail-${t.dataset.dl}.txt`,pre.textContent);return}
+  if(t.dataset.unfold)return unfold(t.dataset.unfold);
+  if(t.dataset.cite)return setCite(t.dataset.cite);
+  if(t.dataset.paper)return pickPaper(t.dataset.paper,false);
+  if(t.dataset.note)return goNote(+t.dataset.note,`[data-note="${t.dataset.note}"]`);
+  if(t.dataset.step)return goNote(curNote+ +t.dataset.step,`[data-step="${t.dataset.step}"]`);
+  if(t.dataset.f&&t.closest(".filters"))return pickJField(t.dataset.f);
+  if(t.dataset.field)return setField(t.dataset.field);
+  if(t.dataset.pq)return answerPQ(+t.dataset.pq,t.dataset.v);
+  if(t.dataset.q){const i=document.getElementById("sq");i.value=t.dataset.q;runModalSearch(i.value);i.focus();return}
+  if(t.hasAttribute("data-opensearch"))return openSearch(t.dataset.opensearch);
+  switch(t.id){
+    case "side-search":case "m-search":return openSearch("");
+    case "sharepaper":return copyText(shareBase()+"#papers-six-"+curPaper,t,"Link copied");
+    case "qb-copy":return copyText(qbText(),t,"Question and title copied");
+    case "qb-clear":{qb={};store.set("rc-qb",qb);const el=document.querySelector('[data-block="start:builder"]');if(el)el.outerHTML=renderBlock(pageOf("start"),pageOf("start").blocks.find(b=>b.id==="builder"));return}
+    case "resetbtn":document.getElementById("resetwrap").innerHTML=`<span class="confirm">Untick everything here? <button class="btn danger sm" type="button" id="reset-yes">Yes, reset</button><button class="btn sm" type="button" id="reset-no">Cancel</button></span>`;document.getElementById("reset-no").focus();return;
+    case "reset-yes":return resetStage();
+    case "reset-no":document.getElementById("resetwrap").innerHTML=resetBtn();document.getElementById("resetbtn").focus();return;
+    case "bk-copy":return copyText(backupCode(),t,"Backup code copied. Keep it somewhere safe.");
+    case "bk-show":{const b=document.getElementById("bk-box");b.hidden=!b.hidden;if(!b.hidden)document.getElementById("bk-code").focus();return}
+    case "bk-restore":return restoreCode(document.getElementById("bk-code").value);
+    case "resetall":document.getElementById("ra-wrap").innerHTML=`<span class="confirm">Untick every checklist? <button class="btn danger sm" type="button" id="resetall-yes">Yes, reset all</button><button class="btn sm" type="button" id="resetall-no">Cancel</button></span>`;document.getElementById("resetall-no").focus();return;
+    case "resetall-yes":ticks={};store.set("rc-ticks",ticks);route({force:true,keepScroll:true});toast("All checklists reset");return;
+    case "resetall-no":document.getElementById("ra-wrap").innerHTML=`<button class="btn danger" type="button" id="resetall">Reset all checklists</button>`;return;
+  }
+});
+document.addEventListener("input",e=>{const t=e.target;
+  if(t.id==="q")return homeSearch(t.value);
+  if(t.id==="sq")return runModalSearch(t.value);
+  if(t.id==="gq")return filterGloss(t.value);
+  if(t.id==="pj-name"){pqName=t.value;const l=document.getElementById("pq-links");if(l)l.innerHTML=pqLinks();return}
+  if(t.dataset.tok!==undefined){tplVals[t.dataset.tok]=t.value;store.set("rc-tpl",tplVals);Object.keys(TPL).forEach(id=>{const pre=document.getElementById("tpl-"+id);if(pre)pre.innerHTML=tplFill(TPL[id].text,TPL_FIELDS[id],true)});return}
+  if(t.dataset.qb){qb[t.dataset.qb]=t.value;store.set("rc-qb",qb);const o=document.getElementById("qb-out");if(o)o.innerHTML=qbHTML();return}
+});
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.matches(".check input"))return tickChange(t);
+  if(t.dataset.finer){qb["finer-"+t.dataset.finer]=t.checked;store.set("rc-qb",qb);return}
+  if(t.id==="fieldsel")return setField(t.value);
+});
+document.addEventListener("keydown",e=>{
+  const ae=document.activeElement,typing=ae&&(/^(input|textarea|select)$/i.test(ae.tagName)||ae.isContentEditable);
+  const dlg=document.getElementById("sdlg"),open=dlg&&!dlg.hidden;
+  if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==="k"){e.preventDefault();open?closeSearch():openSearch("");return}
+  if(open){
+    if(e.key==="Escape"){e.preventDefault();closeSearch();return}
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();moveSel(e.key==="ArrowDown"?1:-1);return}
+    if(e.key==="Enter"&&ae&&ae.id==="sq"){const items=[...document.querySelectorAll("#sres .sr")];const it=items[sel>=0?sel:0];if(it){e.preventDefault();it.click()}return}
+    if(e.key==="Tab"){const f=[...dlg.querySelectorAll("input,button,a[href]")].filter(x=>x.offsetParent!==null);if(!f.length)return;const i=f.indexOf(ae);if(e.shiftKey&&(i<=0)){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}
+    return}
+  if(e.key==="/"&&!typing&&!e.ctrlKey&&!e.metaKey){e.preventDefault();const q=document.getElementById("q");if(q&&cur.id==="home")q.focus();else openSearch("");return}
+  const tab=ae&&ae.closest&&ae.closest('.ptabs [role="tab"]');
+  if(tab&&["ArrowRight","ArrowLeft","Home","End"].includes(e.key)){e.preventDefault();const tabs=[...document.querySelectorAll('.ptabs [role="tab"]')];let i=tabs.indexOf(tab);i=e.key==="Home"?0:e.key==="End"?tabs.length-1:(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length;pickPaper(tabs[i].dataset.paper,true)}
+});
 
-let tt;function toast(m){let el=document.querySelector(".toast");if(!el){el=document.createElement("div");el.className="toast";el.setAttribute("role","status");document.body.appendChild(el)}el.textContent=m;el.hidden=false;clearTimeout(tt);tt=setTimeout(()=>el.hidden=true,2200)}
+let tt;function toast(m){let el=document.querySelector(".toast");if(!el){el=document.createElement("div");el.className="toast";el.setAttribute("role","status");document.body.appendChild(el)}el.textContent=m;el.hidden=false;clearTimeout(tt);tt=setTimeout(()=>el.hidden=true,2400)}
 
 const totop=document.getElementById("totop");
 totop.addEventListener("click",()=>window.scrollTo({top:0}));
 window.addEventListener("scroll",()=>{totop.hidden=window.scrollY<700},{passive:true});
-document.addEventListener("keydown",e=>{if(e.key==="/"&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();if(location.hash&&location.hash!=="#home"){location.hash="home";setTimeout(()=>document.getElementById("q")?.focus(),50)}else document.getElementById("q")?.focus()}});
 document.getElementById("skip").addEventListener("click",()=>{const h=document.querySelector("#view h1");if(h){h.focus({preventScroll:true});h.scrollIntoView()}});
-window.addEventListener("hashchange",route);
+document.querySelectorAll(".kbdk").forEach(k=>k.textContent=MAC?"⌘K":"Ctrl K");
+window.addEventListener("hashchange",()=>route());
 applySettings();
 route();
+/* offline support where the site ships a web app manifest (the GitHub Pages build) */
+if("serviceWorker" in navigator&&location.protocol==="https:"&&document.querySelector('link[rel="manifest"]'))window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
 </script>
 
 </body>
