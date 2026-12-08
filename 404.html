@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found · Research Trail</title>
-<link rel="icon" type="image/svg+xml" href="/research-trail/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/research-trail/favicon.svg" id="fav">
 <meta name="theme-color" content="#0F2342">
 <style>
 :root{--bg:#F4F7FC;--card:#FFFFFF;--ink:#172033;--muted:#4A5568;--accent:#2E4FA8;--line:#E2E6EE;color-scheme:light}
@@ -22,7 +22,11 @@ a.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 <svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F2342"/><circle cx="32" cy="32" r="23" fill="none" stroke="#EAF0F8" stroke-width="2.5"/><path d="M32 10 L39 32 L32 54 L25 32 Z" fill="#AFC2F8"/><circle cx="32" cy="32" r="3.3" fill="#0F2342" stroke="#EAF0F8" stroke-width="1.6"/></svg>
 <h1>This page has wandered off the trail</h1>
 <p>The address may be mistyped, or the page may have moved. Everything in Research Trail lives on its home page.</p>
-<a class="btn" href="/research-trail/">Go to Research Trail</a>
+<a class="btn" id="home" href="/research-trail/">Go to Research Trail</a>
+<script>
+/* Works on GitHub Pages (/research-trail/) and at the root of other hosts such as Firebase */
+(function(){var b=/^\/research-trail(\/|$)/.test(location.pathname)?"/research-trail/":"/";document.getElementById("home").href=b;document.getElementById("fav").href=b+"favicon.svg";})();
+</script>
 </main>
 </body>
 </html>
