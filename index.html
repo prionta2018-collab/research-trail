@@ -553,6 +553,9 @@ details.manage[open] summary::after,.tplfill[open] summary::after{content:"−"}
 .vrow p{color:var(--muted);font-size:.93rem;margin-top:3px;line-height:1.55}
 @container (max-width:520px){.vrow{grid-template-columns:1fr;gap:8px}}
 .gloss-empty{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px;padding:18px;border:1px dashed var(--line-strong);border-radius:14px;color:var(--muted)}
+.installhelp{max-width:620px;padding:16px 20px;border-radius:14px;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line))}
+.installhelp ol{margin:8px 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:6px;line-height:1.5}
+#installbtn .ico{width:18px;height:18px}
 .nojs{max-width:640px;margin:0 auto 40px;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
 .nojs h1{margin-bottom:10px}
 @media print{
@@ -650,6 +653,7 @@ const ICON={
   bulb:"M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z",
   bolt:"M13 2L4 14h7l-1 8 9-12h-7z",
   play:"M8 5l11 7-11 7z",
+  download:"M12 4v11M7 10l5 5 5-5M5 20h14",
   check:"M5 12l4.5 4.5L19 7",
   search:"M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4-4",
   alert:"M12 3l10 18H2zM12 10v4M12 17.5v.5",
@@ -2088,7 +2092,8 @@ function renderHome(){
     <h1 tabindex="-1">Research Trail</h1>
     <p class="hero-sub">A step-by-step guide to doing research and getting it published, from choosing a topic to answering reviewers.</p>
     <p class="lede">It brings together trusted guides, rules, journals and tools from across the web, explains each step in plain language, and shows how real papers do it. Examples lean towards electrical and electronic engineering.</p>
-    <div class="cta-row"><a class="btn primary lg" href="#start">Start with Stage 1 →</a><a class="btn lg" href="#papers-six">See real papers explained</a></div>
+    <div class="cta-row"><a class="btn primary lg" href="#start">Start with Stage 1 →</a><a class="btn lg" href="#papers-six">See real papers explained</a>${canInstallHere()?`<button class="btn lg" type="button" id="installbtn">${icon("download")}Install app</button>`:""}</div>
+    <div class="installhelp" id="installhelp" role="status" hidden></div>
     <div class="search">${icon("search")}<input id="q" type="search" aria-label="Search the guide and all resources" placeholder="Search: IMRaD, cover letter, LTspice, ethics…" autocomplete="off"></div>
     <span class="hint">Tip: press <kbd>/</kbd> or <kbd class="kbdk">${MAC?"⌘K":"Ctrl K"}</kbd> to search from any page</span>
   </div></section>
@@ -2285,6 +2290,21 @@ function runModalSearch(v){const body=document.getElementById("sres"),t=v.trim()
   const R=runSearch(t);body.innerHTML=R.total?resultsHTML(R):`<p class="sempty">No results for “${esc(t)}”. Try a shorter or more general word.</p>`}
 function moveSel(d){const items=[...document.querySelectorAll("#sres .sr")];if(!items.length)return;sel=(sel+d+items.length)%items.length;items.forEach((a,i)=>a.setAttribute("aria-selected",i===sel));items[sel].scrollIntoView({block:"nearest"});document.getElementById("sq").setAttribute("aria-activedescendant",items[sel].id)}
 
+/* ---------- install as an app ---------- */
+let installEvt=null;
+const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const canInstallHere=()=>!!document.querySelector('link[rel="manifest"]')&&!isStandalone();
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
+window.addEventListener("appinstalled",()=>{installEvt=null;const b=document.getElementById("installbtn");if(b)b.hidden=true;const h=document.getElementById("installhelp");if(h)h.hidden=true;toast("Research Trail is installed")});
+function installApp(){
+  if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();ev.userChoice.then(c=>{if(c&&c.outcome==="accepted")toast("Installing Research Trail…")}).catch(()=>{});return}
+  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  const h=document.getElementById("installhelp");if(!h)return;
+  h.innerHTML=ios?`<b>Install on iPhone or iPad</b><ol><li>Open this page in <b>Safari</b>.</li><li>Tap the <b>Share</b> button.</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol>`
+    :`<b>Install Research Trail</b><ol><li><b>Android:</b> open the browser menu (⋮) and choose <b>Install app</b> or <b>Add to Home screen</b>.</li><li><b>Computer (Chrome or Edge):</b> click the install icon at the right end of the address bar, or open the menu and choose <b>Install Research Trail</b>.</li><li>Firefox and some other browsers can’t install web apps; open this page in Chrome or Edge instead.</li></ol>`;
+  h.hidden=false;
+}
+
 /* ---------- events (delegated, so they survive re-renders) ---------- */
 document.addEventListener("click",e=>{
   const a=e.target.closest(".sr");if(a&&a.closest("#sdlg")){closeSearch(true);return}
@@ -2307,6 +2327,7 @@ document.addEventListener("click",e=>{
   if(t.hasAttribute("data-opensearch"))return openSearch(t.dataset.opensearch);
   switch(t.id){
     case "side-search":case "m-search":return openSearch("");
+    case "installbtn":return installApp();
     case "sharepaper":return copyText(shareBase()+"#papers-six-"+curPaper,t,"Link copied");
     case "qb-copy":return copyText(qbText(),t,"Question and title copied");
     case "qb-clear":{qb={};store.set("rc-qb",qb);const el=document.querySelector('[data-block="start:builder"]');if(el)el.outerHTML=renderBlock(pageOf("start"),pageOf("start").blocks.find(b=>b.id==="builder"));return}
