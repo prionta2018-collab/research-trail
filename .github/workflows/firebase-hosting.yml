@@ -1,0 +1,25 @@
+# Publishes the site to https://research-trail.web.app whenever main changes.
+# It needs the FIREBASE_SERVICE_ACCOUNT_RESEARCH_TRAIL secret, which
+# "firebase init hosting:github" adds to this repository. Until then it skips.
+name: Deploy to Firebase Hosting
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_RESEARCH_TRAIL }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.SA != ''
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        if: env.SA != ''
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_RESEARCH_TRAIL }}
+          channelId: live
+          projectId: research-trail
+      - if: env.SA == ''
+        run: echo "Firebase secret not set yet; skipping deploy."

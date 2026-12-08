@@ -2,7 +2,7 @@
 
 A free, student-friendly guide to academic research and scientific publishing, with examples from electrical and electronic engineering (EEE).
 
-**Website:** https://prionta2018-collab.github.io/research-trail/
+**Website:** https://research-trail.web.app/
 
 ## What's inside
 
