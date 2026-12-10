@@ -6,9 +6,14 @@
       ".firebaserc",
       "README.md",
       "**/.*",
+      "**/.*/**",
       "**/node_modules/**"
     ],
     "headers": [
+      {
+        "source": "/",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
       {
         "source": "**/*.@(html|webmanifest|js)",
         "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
